@@ -1,4 +1,4 @@
-# Funnel for Example Youth Literacy Nonprofit, 2026-11-28
+# Funnel for Example Youth Literacy Nonprofit, 2026-11-29
 
 Checked **1061** opportunities: **14** apply now, **3** prepare for, **1044** skipped.
 
@@ -23,7 +23,7 @@ Checked **1061** opportunities: **14** apply now, **3** prepare for, **1044** sk
   - Matches community-development
   - Odds: better (Local or state pool: fewer applicants)
 - **Golden LEAF Open Grants Program** (Golden LEAF Foundation, grant) [curated](https://goldenleaf.org/funding-opportunities/open-grants/)
-  - Due in 26 days
+  - Due in 25 days
   - Get letters of support
   - Open to nonprofit applicants
   - Matches community-development
@@ -34,7 +34,13 @@ Checked **1061** opportunities: **14** apply now, **3** prepare for, **1044** sk
   - Matches community-development
   - Odds: better (Local or state pool: fewer applicants)
 - **Resident Opportunity and Self-Sufficiency Service Coordinator (ROSS-SC) Program – Fiscal Year 2026** (Department of Housing and Urban Development, grant) [grants.gov](https://www.grants.gov/search-results-detail/361994)
-  - Due in 38 days
+  - Due in 37 days
+  - Plan your match: this program requires cost share
+  - Open to nonprofit applicants
+  - Matches community-development, education
+  - Odds: fair (Competitive national pool)
+- **Fiscal Year (FY) 2027 AmeriCorps State and National Competitive Grants** (AmeriCorps, grant) [grants.gov](https://www.grants.gov/search-results-detail/363696)
+  - Due in 45 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches community-development, education
@@ -51,12 +57,6 @@ Checked **1061** opportunities: **14** apply now, **3** prepare for, **1044** sk
   - Open to nonprofit applicants
   - Matches community-development
   - Only part of the area qualifies: check the address
-- **Fiscal Year (FY) 2027 AmeriCorps State and National Competitive Grants** (AmeriCorps, grant) [grants.gov](https://www.grants.gov/search-results-detail/363696)
-  - Due in 46 days
-  - Plan your match: this program requires cost share
-  - Open to nonprofit applicants
-  - Matches community-development, education
-  - Odds: fair (Competitive national pool)
 - **SBA Program for Investment in Microentrepreneurs (PRIME)** (US Small Business Administration, grant) [curated](https://simpler.grants.gov/opportunity/c55857c6-55ef-453b-b9ce-37c31ba73a5b)
   - Open or rolling
   - Open to nonprofit applicants

@@ -1,4 +1,4 @@
-# Collector report, 2026-11-28
+# Collector report, 2026-11-29
 
 | Source | Records | Status |
 | --- | ---: | --- |
@@ -14,7 +14,6 @@
 - [NC IDEA SEED Grant](https://ncidea.org/nc-idea-seed/) (`nc-idea-seed`)
 - [NC IDEA MICRO Grant](https://ncidea.org/nc-idea-micro/) (`nc-idea-micro`)
 - [Forsyth County Community Grants](https://forsyth.cc/communitygrants/) (`forsyth-community-grants`)
-- [Davie Community Foundation Community Grants](https://www.daviefoundation.org/grants/community/) (`davie-cf-community-grants`)
 
 ## Closing in the next 3 weeks
 
