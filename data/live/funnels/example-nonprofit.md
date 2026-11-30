@@ -1,6 +1,6 @@
-# Funnel for Example Youth Literacy Nonprofit, 2026-11-29
+# Funnel for Example Youth Literacy Nonprofit, 2026-11-30
 
-Checked **1061** opportunities: **14** apply now, **3** prepare for, **1044** skipped.
+Checked **1063** opportunities: **14** apply now, **3** prepare for, **1046** skipped.
 
 ## Apply now
 
@@ -23,7 +23,7 @@ Checked **1061** opportunities: **14** apply now, **3** prepare for, **1044** sk
   - Matches community-development
   - Odds: better (Local or state pool: fewer applicants)
 - **Golden LEAF Open Grants Program** (Golden LEAF Foundation, grant) [curated](https://goldenleaf.org/funding-opportunities/open-grants/)
-  - Due in 25 days
+  - Due in 24 days
   - Get letters of support
   - Open to nonprofit applicants
   - Matches community-development
@@ -34,13 +34,13 @@ Checked **1061** opportunities: **14** apply now, **3** prepare for, **1044** sk
   - Matches community-development
   - Odds: better (Local or state pool: fewer applicants)
 - **Resident Opportunity and Self-Sufficiency Service Coordinator (ROSS-SC) Program – Fiscal Year 2026** (Department of Housing and Urban Development, grant) [grants.gov](https://www.grants.gov/search-results-detail/361994)
-  - Due in 37 days
+  - Due in 36 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches community-development, education
   - Odds: fair (Competitive national pool)
 - **Fiscal Year (FY) 2027 AmeriCorps State and National Competitive Grants** (AmeriCorps, grant) [grants.gov](https://www.grants.gov/search-results-detail/363696)
-  - Due in 45 days
+  - Due in 44 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches community-development, education
@@ -111,9 +111,9 @@ Checked **1061** opportunities: **14** apply now, **3** prepare for, **1044** sk
 | --- | ---: |
 | Only for | 722 |
 | No match to your focus areas | 134 |
-| Not open to nonprofits | 115 |
+| Not open to nonprofits | 116 |
 | Closed | 27 |
-| Weak match | 23 |
+| Weak match | 24 |
 | Outside your area | 12 |
 | Notice or request for information, not a funding call | 4 |
 | For Alaska only | 3 |

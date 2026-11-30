@@ -1,19 +1,26 @@
-# Collector report, 2026-11-29
+# Collector report, 2026-11-30
 
 | Source | Records | Status |
 | --- | ---: | --- |
-| grants.gov | 997 | ok |
+| grants.gov | 999 | ok |
 | sbir.gov | 0 | unavailable |
 | sam.gov contracts | 0 | ok |
 | sam.gov assistance listings | 0 | ok |
 
-**997 open opportunities. 0 new since the last run, 0 closed or removed.**
+**999 open opportunities. 2 new since the last run, 0 closed or removed.**
 
 ## Curated pages that changed (re-check these in data/grants.json)
 
 - [NC IDEA SEED Grant](https://ncidea.org/nc-idea-seed/) (`nc-idea-seed`)
 - [NC IDEA MICRO Grant](https://ncidea.org/nc-idea-micro/) (`nc-idea-micro`)
 - [Forsyth County Community Grants](https://forsyth.cc/communitygrants/) (`forsyth-community-grants`)
+- [Forsyth County Small Business Individual Development Account (IDA)](https://forsyth.cc/housing/SmallBusinessIDA.aspx) (`forsyth-small-business-ida`)
+- [Davie Community Foundation Community Grants](https://www.daviefoundation.org/grants/community/) (`davie-cf-community-grants`)
+
+## New
+
+- FY26 (2) Congressional Directed Spending 2 (Small Business Administration), due 2026-12-01 [grants.gov](https://www.grants.gov/search-results-detail/364321)
+- FY 2027 National Infrastructure Investments (Office of the Secretary - Policy), due 2027-02-28 [grants.gov](https://www.grants.gov/search-results-detail/364322)
 
 ## Closing in the next 3 weeks
 
@@ -25,6 +32,7 @@
 - 2026-11-30: NIJ FY 2026 Research on the Abuse, Neglect, and Exploitation of Elderly Individuals (National Institute of Justice)
 - 2026-12-01: Accelerating Scale-up and Pre-piloting of Emerging Chemical Technologies (ASPECT) (Golden Field Office)
 - 2026-12-01: Computational Mathematics (U.S. National Science Foundation)
+- 2026-12-01: FY26 (2) Congressional Directed Spending 2 (Small Business Administration)
 - 2026-12-01: John H. Prescott Marine Mammal Rescue Assistance Grant (DOC NOAA - ERA Production)
 - 2026-12-01: Microplastics Research and Resource Coordination Center (U24 - Clinical Trial Not Allowed) (National Institutes of Health)
 - 2026-12-01: National Center for Construction Safety and Health Research and Translation (U54) (Centers for Disease Control and Prevention - ERA)
