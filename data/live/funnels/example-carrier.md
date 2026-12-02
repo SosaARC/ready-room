@@ -1,6 +1,6 @@
-# Funnel for 5908 Logistics, 2026-11-30
+# Funnel for 5908 Logistics, 2026-12-02
 
-Checked **1063** opportunities: **4** apply now, **5** prepare for, **1054** skipped.
+Checked **1051** opportunities: **4** apply now, **5** prepare for, **1042** skipped.
 
 ## Apply now
 
@@ -50,12 +50,12 @@ Checked **1063** opportunities: **4** apply now, **5** prepare for, **1054** ski
   - Get a project budget
   - Write the core answers (need, use of funds, impact)
 - **Freed Fellowship Grant** (Freed Fellowship, grant) [curated](https://freedfellowship.com/)
-  - Due in 0 days, but you need about 9. Get ready for the next round.
+  - Last round closed 2026-11-30. Get ready for the next one (about 9 days of prep).
   - Write the core answers (need, use of funds, impact)
   - Open to for-profit applicants
   - Odds: long shot (National program with many applicants per award)
 - **Verizon Small Business Digital Ready $10K Grants** (Verizon, with LISC, grant) [curated](https://digitalready.verizonwireless.com/funding/details)
-  - Due in 7 days, but you need about 12. Get ready for the next round.
+  - Due in 5 days, but you need about 12. Get ready for the next round.
   - Get a W-9
   - Write the core answers (need, use of funds, impact)
   - Open to for-profit applicants
@@ -65,12 +65,12 @@ Checked **1063** opportunities: **4** apply now, **5** prepare for, **1054** ski
 
 | Reason | Count |
 | --- | ---: |
-| Only for | 704 |
-| Nonprofits or governments only | 213 |
-| No match to your focus areas | 96 |
+| Only for | 699 |
+| Nonprofits or governments only | 210 |
+| No match to your focus areas | 93 |
 | Closed | 19 |
-| Weak match | 7 |
 | Outside your area | 6 |
+| Weak match | 6 |
 | Notice or request for information, not a funding call | 4 |
 | For Alaska only | 3 |
 | Excludes | 2 |
