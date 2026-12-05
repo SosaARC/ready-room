@@ -1,36 +1,24 @@
-# Collector report, 2026-12-04
+# Collector report, 2026-12-05
 
 | Source | Records | Status |
 | --- | ---: | --- |
-| grants.gov | 991 | ok |
+| grants.gov | 988 | ok |
 | sbir.gov | 0 | unavailable |
 | sam.gov contracts | 0 | ok |
 | sam.gov assistance listings | 0 | ok |
 
-**991 open opportunities. 7 new since the last run, 2 closed or removed.**
+**988 open opportunities. 0 new since the last run, 3 closed or removed.**
 
 ## Curated pages that changed (re-check these in data/grants.json)
 
 - [NC IDEA SEED Grant](https://ncidea.org/nc-idea-seed/) (`nc-idea-seed`)
 - [NC IDEA MICRO Grant](https://ncidea.org/nc-idea-micro/) (`nc-idea-micro`)
-- [NC AgVentures Farm Grant](https://agventures.ces.ncsu.edu/application-for-ag-ventures-grant) (`nc-agventures`)
+- [Mobile Sources Emissions Reductions Grant (MSERG)](https://www.deq.nc.gov/about/divisions/air-quality/motor-vehicles-and-air-quality/mobile-sources-emissions-reductions-grant) (`nc-deq-mserg`)
 - [Forsyth County Community Grants](https://forsyth.cc/communitygrants/) (`forsyth-community-grants`)
-- [Guilford County Community-Based Organization Funding](https://guilfordcountync.gov/CBOs) (`guilford-county-cbo`)
-
-## New
-
-- Characterization and Data Analysis Centers for the Clinical Proteomic Tumor Analysis Consortium (U24 Clinical Trial Not Allowed) (National Institutes of Health), due 2027-06-01 [grants.gov](https://www.grants.gov/search-results-detail/364339)
-- Translational Centers for the Clinical Proteomic Tumor Analysis Consortium (U01 Clinical Trial Not Allowed) (National Institutes of Health), due 2027-06-01 [grants.gov](https://www.grants.gov/search-results-detail/364338)
-- Seamless Early-Stage Clinical Drug Development (Phase 1 to 2a) for Novel therapeutic Agents for the Spectrum of Alzheimer's Disease (AD) and AD-related Dementias (ADRD) (UG3/UH3 Clinical Trial Required) (National Institutes of Health), due 2027-07-10 [grants.gov](https://www.grants.gov/search-results-detail/364337)
-- Early-Stage Investigator Visionary Award (DP2 Clinical Trial Not Allowed) (National Institutes of Health), due 2030-01-25 [grants.gov](https://www.grants.gov/search-results-detail/360646)
-- English Speakers Job Fair – Third Edition (U.S. Mission to Morocco), due 2027-02-02 [grants.gov](https://www.grants.gov/search-results-detail/364333)
-- Data Driven Approaches to Crime and Traffic Safety (“DDACTS”) 2.0 (National Highway Traffic Safety Administration), due 2027-01-07 [grants.gov](https://www.grants.gov/search-results-detail/364340)
-- Fiscal Year (FY) 2027 AmeriCorps State and National Native Nations Grants (AmeriCorps), due 2027-04-09 [grants.gov](https://www.grants.gov/search-results-detail/364241)
 
 ## Closing in the next 3 weeks
 
-- 2026-12-04: NIH Research Software Engineer (RSE) Award (R50 Clinical Trials Not Allowed) (National Institutes of Health)
-- 2026-12-04: Specialty Crop Multi-State Grant Program 2026 (Agricultural Marketing Service)
+- 2026-12-05: Research Experiences and/or Mentoring Networks through Research Education to Enhance Clinician-Scientists' Participation in NIDCDs Research (R25 Clinical Trial Not Allowed) (National Institutes of Health)
 - 2026-12-06: Strengthening Moldova’s Energy and Trade Security (Bureau of European and Eurasian Affairs)
 - 2026-12-07: MPPEP Phase 3 Invasive Wild-Caught Catfish (Rural Business-Cooperative Service)
 - 2026-12-07: NEA Arts and Artifacts Domestic Indemnity Program 1, FY2027 (12/26) (National Endowment for the Arts)

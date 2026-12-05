@@ -1,6 +1,6 @@
-# Funnel for Example Youth Literacy Nonprofit, 2026-12-04
+# Funnel for Example Youth Literacy Nonprofit, 2026-12-05
 
-Checked **1055** opportunities: **14** apply now, **3** prepare for, **1038** skipped.
+Checked **1052** opportunities: **14** apply now, **3** prepare for, **1035** skipped.
 
 ## Apply now
 
@@ -23,7 +23,7 @@ Checked **1055** opportunities: **14** apply now, **3** prepare for, **1038** sk
   - Matches community-development
   - Odds: better (Local or state pool: fewer applicants)
 - **Golden LEAF Open Grants Program** (Golden LEAF Foundation, grant) [curated](https://goldenleaf.org/funding-opportunities/open-grants/)
-  - Due in 20 days
+  - Due in 19 days
   - Get letters of support
   - Open to nonprofit applicants
   - Matches community-development
@@ -34,13 +34,13 @@ Checked **1055** opportunities: **14** apply now, **3** prepare for, **1038** sk
   - Matches community-development
   - Odds: better (Local or state pool: fewer applicants)
 - **Resident Opportunity and Self-Sufficiency Service Coordinator (ROSS-SC) Program – Fiscal Year 2026** (Department of Housing and Urban Development, grant) [grants.gov](https://www.grants.gov/search-results-detail/361994)
-  - Due in 32 days
+  - Due in 31 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches community-development, education
   - Odds: fair (Competitive national pool)
 - **Fiscal Year (FY) 2027 AmeriCorps State and National Competitive Grants** (AmeriCorps, grant) [grants.gov](https://www.grants.gov/search-results-detail/363696)
-  - Due in 40 days
+  - Due in 39 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches community-development, education
@@ -109,8 +109,8 @@ Checked **1055** opportunities: **14** apply now, **3** prepare for, **1038** sk
 
 | Reason | Count |
 | --- | ---: |
-| Only for | 721 |
-| No match to your focus areas | 128 |
+| Only for | 719 |
+| No match to your focus areas | 127 |
 | Not open to nonprofits | 114 |
 | Closed | 29 |
 | Weak match | 23 |
