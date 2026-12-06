@@ -1,24 +1,23 @@
-# Collector report, 2026-12-05
+# Collector report, 2026-12-06
 
 | Source | Records | Status |
 | --- | ---: | --- |
-| grants.gov | 988 | ok |
+| grants.gov | 987 | ok |
 | sbir.gov | 0 | unavailable |
 | sam.gov contracts | 0 | ok |
 | sam.gov assistance listings | 0 | ok |
 
-**988 open opportunities. 0 new since the last run, 3 closed or removed.**
+**987 open opportunities. 0 new since the last run, 1 closed or removed.**
 
 ## Curated pages that changed (re-check these in data/grants.json)
 
 - [NC IDEA SEED Grant](https://ncidea.org/nc-idea-seed/) (`nc-idea-seed`)
 - [NC IDEA MICRO Grant](https://ncidea.org/nc-idea-micro/) (`nc-idea-micro`)
-- [Mobile Sources Emissions Reductions Grant (MSERG)](https://www.deq.nc.gov/about/divisions/air-quality/motor-vehicles-and-air-quality/mobile-sources-emissions-reductions-grant) (`nc-deq-mserg`)
 - [Forsyth County Community Grants](https://forsyth.cc/communitygrants/) (`forsyth-community-grants`)
+- [Artist Support Grants (Davidson, Davie, Forsyth, Guilford, Randolph consortium)](https://www.intothearts.org/post/artist-support-grants-application-open-monday-june-1-2026) (`ncac-artist-support-triad`)
 
 ## Closing in the next 3 weeks
 
-- 2026-12-05: Research Experiences and/or Mentoring Networks through Research Education to Enhance Clinician-Scientists' Participation in NIDCDs Research (R25 Clinical Trial Not Allowed) (National Institutes of Health)
 - 2026-12-06: Strengthening Moldova’s Energy and Trade Security (Bureau of European and Eurasian Affairs)
 - 2026-12-07: MPPEP Phase 3 Invasive Wild-Caught Catfish (Rural Business-Cooperative Service)
 - 2026-12-07: NEA Arts and Artifacts Domestic Indemnity Program 1, FY2027 (12/26) (National Endowment for the Arts)

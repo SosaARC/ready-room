@@ -1,6 +1,6 @@
-# Funnel for Example Youth Literacy Nonprofit, 2026-12-05
+# Funnel for Example Youth Literacy Nonprofit, 2026-12-06
 
-Checked **1052** opportunities: **14** apply now, **3** prepare for, **1035** skipped.
+Checked **1051** opportunities: **14** apply now, **3** prepare for, **1034** skipped.
 
 ## Apply now
 
@@ -23,7 +23,7 @@ Checked **1052** opportunities: **14** apply now, **3** prepare for, **1035** sk
   - Matches community-development
   - Odds: better (Local or state pool: fewer applicants)
 - **Golden LEAF Open Grants Program** (Golden LEAF Foundation, grant) [curated](https://goldenleaf.org/funding-opportunities/open-grants/)
-  - Due in 19 days
+  - Due in 18 days
   - Get letters of support
   - Open to nonprofit applicants
   - Matches community-development
@@ -34,13 +34,13 @@ Checked **1052** opportunities: **14** apply now, **3** prepare for, **1035** sk
   - Matches community-development
   - Odds: better (Local or state pool: fewer applicants)
 - **Resident Opportunity and Self-Sufficiency Service Coordinator (ROSS-SC) Program – Fiscal Year 2026** (Department of Housing and Urban Development, grant) [grants.gov](https://www.grants.gov/search-results-detail/361994)
-  - Due in 31 days
+  - Due in 30 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches community-development, education
   - Odds: fair (Competitive national pool)
 - **Fiscal Year (FY) 2027 AmeriCorps State and National Competitive Grants** (AmeriCorps, grant) [grants.gov](https://www.grants.gov/search-results-detail/363696)
-  - Due in 39 days
+  - Due in 38 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches community-development, education
@@ -109,7 +109,7 @@ Checked **1052** opportunities: **14** apply now, **3** prepare for, **1035** sk
 
 | Reason | Count |
 | --- | ---: |
-| Only for | 719 |
+| Only for | 718 |
 | No match to your focus areas | 127 |
 | Not open to nonprofits | 114 |
 | Closed | 29 |
