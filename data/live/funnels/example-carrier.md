@@ -1,6 +1,6 @@
-# Funnel for 5908 Logistics, 2026-12-06
+# Funnel for 5908 Logistics, 2026-12-07
 
-Checked **1051** opportunities: **4** apply now, **5** prepare for, **1042** skipped.
+Checked **1052** opportunities: **4** apply now, **5** prepare for, **1043** skipped.
 
 ## Apply now
 
@@ -55,7 +55,7 @@ Checked **1051** opportunities: **4** apply now, **5** prepare for, **1042** ski
   - Open to for-profit applicants
   - Odds: long shot (National program with many applicants per award)
 - **Verizon Small Business Digital Ready $10K Grants** (Verizon, with LISC, grant) [curated](https://digitalready.verizonwireless.com/funding/details)
-  - Due in 1 days, but you need about 12. Get ready for the next round.
+  - Due in 0 days, but you need about 12. Get ready for the next round.
   - Get a W-9
   - Write the core answers (need, use of funds, impact)
   - Open to for-profit applicants
@@ -65,7 +65,7 @@ Checked **1051** opportunities: **4** apply now, **5** prepare for, **1042** ski
 
 | Reason | Count |
 | --- | ---: |
-| Only for | 700 |
+| Only for | 701 |
 | Nonprofits or governments only | 209 |
 | No match to your focus areas | 94 |
 | Closed | 19 |
