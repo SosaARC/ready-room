@@ -1,35 +1,27 @@
-# Collector report, 2026-12-07
+# Collector report, 2026-12-08
 
 | Source | Records | Status |
 | --- | ---: | --- |
-| grants.gov | 988 | ok |
+| grants.gov | 984 | ok |
 | sbir.gov | 0 | unavailable |
 | sam.gov contracts | 0 | ok |
 | sam.gov assistance listings | 0 | ok |
 
-**988 open opportunities. 3 new since the last run, 2 closed or removed.**
+**984 open opportunities. 1 new since the last run, 5 closed or removed.**
 
 ## Curated pages that changed (re-check these in data/grants.json)
 
 - [NC IDEA SEED Grant](https://ncidea.org/nc-idea-seed/) (`nc-idea-seed`)
 - [NC IDEA MICRO Grant](https://ncidea.org/nc-idea-micro/) (`nc-idea-micro`)
-- [Mobile Sources Emissions Reductions Grant (MSERG)](https://www.deq.nc.gov/about/divisions/air-quality/motor-vehicles-and-air-quality/mobile-sources-emissions-reductions-grant) (`nc-deq-mserg`)
 - [Forsyth County Community Grants](https://forsyth.cc/communitygrants/) (`forsyth-community-grants`)
-- [NC Arts Council Project Support Grants](https://www.ncarts.org/grants-resources/grants-dashboard/project-support-grants) (`ncac-project-support`)
+- [Verizon Small Business Digital Ready $10K Grants](https://digitalready.verizonwireless.com/funding/details) (`verizon-digital-ready`)
 
 ## New
 
-- Molecular Phenotypes of Null Alleles in Cells (MorPhiC) Data Production Center (U01 Clinical trials not allowed) (National Institutes of Health), due 2027-06-07 [grants.gov](https://www.grants.gov/search-results-detail/364349)
-- Molecular Phenotypes of Null Alleles in Cells (MorPhiC) data resource and administrative coordinating center (U24 Clinical Trial Not Allowed) (National Institutes of Health), due 2027-06-07 [grants.gov](https://www.grants.gov/search-results-detail/364350)
-- F27AS00018 Sea Duck Joint Venture FY27 Competitive Grants (Fish and Wildlife Service), due 2027-03-13 [grants.gov](https://www.grants.gov/search-results-detail/364351)
+- OJP FY 2026 Integrity in American Elections Grant Program (Bureau of Justice Assistance), due 2026-12-22 [grants.gov](https://www.grants.gov/search-results-detail/364097)
 
 ## Closing in the next 3 weeks
 
-- 2026-12-07: MPPEP Phase 3 Invasive Wild-Caught Catfish (Rural Business-Cooperative Service)
-- 2026-12-07: NEA Arts and Artifacts Domestic Indemnity Program 1, FY2027 (12/26) (National Endowment for the Arts)
-- 2026-12-07: NIAID Investigator Initiated Program Project Applications (P01 Clinical Trial Not Allowed) (National Institutes of Health)
-- 2026-12-07: OVW Fiscal Year 2026 Grants to Tribal Domestic Violence and Sexual Assault Coalitions Program (Office on Violence Against Women)
-- 2026-12-07: Silcon Carbide Cladding Lead Test Rod Development-Phase 1 (Idaho Field Office)
 - 2026-12-08: BJA FY 2026 Postconviction Testing of DNA Evidence (Bureau of Justice Assistance)
 - 2026-12-08: Exploratory/Developmental Grants Related to the World Trade Center Health Program (R21) (Centers for Disease Control and Prevention - ERA)
 - 2026-12-08: Great Lakes Restoration Initiative: Community Forest and Open Space Conservation Program (Forest Service)
@@ -59,6 +51,7 @@
 - 2026-12-17: Fiscal Years 2025 and 2026 Congestion Relief Program (DOT Federal Highway Administration)
 - 2026-12-17: The Genesis Mission:  Transforming Science and Energy with AI (Office of Science)
 - 2026-12-19: Family-to-Family Health Information Centers (F2F HIC) (Health Resources and Services Administration)
+- 2026-12-22: OJP FY 2026 Integrity in American Elections Grant Program (Bureau of Justice Assistance)
 - 2026-12-22: Regional Excellence for Access to Comprehensive Care for Hemophilia Networks (REACH Networks) (Health Resources and Services Administration)
 - 2026-12-28: FY 2027 Crash Causal Factors Program (DOT-Federal Motor Carrier Safety Administration)
 - 2026-12-28: Fiscal Year 2026 Great American Digital Corridors (GADC) Program (DOT Federal Highway Administration)

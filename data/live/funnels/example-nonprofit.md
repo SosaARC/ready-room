@@ -1,6 +1,6 @@
-# Funnel for Example Youth Literacy Nonprofit, 2026-12-07
+# Funnel for Example Youth Literacy Nonprofit, 2026-12-08
 
-Checked **1052** opportunities: **14** apply now, **3** prepare for, **1035** skipped.
+Checked **1048** opportunities: **13** apply now, **4** prepare for, **1031** skipped.
 
 ## Apply now
 
@@ -22,25 +22,19 @@ Checked **1052** opportunities: **14** apply now, **3** prepare for, **1035** sk
   - Local to you
   - Matches community-development
   - Odds: better (Local or state pool: fewer applicants)
-- **Golden LEAF Open Grants Program** (Golden LEAF Foundation, grant) [curated](https://goldenleaf.org/funding-opportunities/open-grants/)
-  - Due in 17 days
-  - Get letters of support
-  - Open to nonprofit applicants
-  - Matches community-development
-  - Odds: better (Local or state pool: fewer applicants)
 - **Z. Smith Reynolds Foundation Community Progress Fund** (Z. Smith Reynolds Foundation, grant) [curated](https://zsr.org/grant/community-progress-fund/)
   - Open or rolling
   - Open to nonprofit applicants
   - Matches community-development
   - Odds: better (Local or state pool: fewer applicants)
 - **Resident Opportunity and Self-Sufficiency Service Coordinator (ROSS-SC) Program – Fiscal Year 2026** (Department of Housing and Urban Development, grant) [grants.gov](https://www.grants.gov/search-results-detail/361994)
-  - Due in 29 days
+  - Due in 28 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches community-development, education
   - Odds: fair (Competitive national pool)
 - **Fiscal Year (FY) 2027 AmeriCorps State and National Competitive Grants** (AmeriCorps, grant) [grants.gov](https://www.grants.gov/search-results-detail/363696)
-  - Due in 37 days
+  - Due in 36 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches community-development, education
@@ -104,14 +98,20 @@ Checked **1052** opportunities: **14** apply now, **3** prepare for, **1035** sk
   - Local to you
   - Matches community-development
   - Only part of the area qualifies: check the address
+- **Golden LEAF Open Grants Program** (Golden LEAF Foundation, grant) [curated](https://goldenleaf.org/funding-opportunities/open-grants/)
+  - Due in 16 days, but you need about 17. Get ready for the next round.
+  - Get letters of support
+  - Open to nonprofit applicants
+  - Matches community-development
+  - Odds: better (Local or state pool: fewer applicants)
 
 ## Why the rest were skipped
 
 | Reason | Count |
 | --- | ---: |
-| Only for | 719 |
-| No match to your focus areas | 127 |
-| Not open to nonprofits | 114 |
+| Only for | 718 |
+| No match to your focus areas | 123 |
+| Not open to nonprofits | 115 |
 | Closed | 29 |
 | Weak match | 23 |
 | Outside your area | 12 |
