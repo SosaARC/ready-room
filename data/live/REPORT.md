@@ -1,33 +1,32 @@
-# Collector report, 2026-12-08
+# Collector report, 2026-12-10
 
 | Source | Records | Status |
 | --- | ---: | --- |
-| grants.gov | 984 | ok |
+| grants.gov | 982 | ok |
 | sbir.gov | 0 | unavailable |
 | sam.gov contracts | 0 | ok |
 | sam.gov assistance listings | 0 | ok |
 
-**984 open opportunities. 1 new since the last run, 5 closed or removed.**
+**982 open opportunities. 4 new since the last run, 6 closed or removed.**
 
 ## Curated pages that changed (re-check these in data/grants.json)
 
 - [NC IDEA SEED Grant](https://ncidea.org/nc-idea-seed/) (`nc-idea-seed`)
 - [NC IDEA MICRO Grant](https://ncidea.org/nc-idea-micro/) (`nc-idea-micro`)
+- [Mobile Sources Emissions Reductions Grant (MSERG)](https://www.deq.nc.gov/about/divisions/air-quality/motor-vehicles-and-air-quality/mobile-sources-emissions-reductions-grant) (`nc-deq-mserg`)
 - [Forsyth County Community Grants](https://forsyth.cc/communitygrants/) (`forsyth-community-grants`)
-- [Verizon Small Business Digital Ready $10K Grants](https://digitalready.verizonwireless.com/funding/details) (`verizon-digital-ready`)
+- [Guilford County Community-Based Organization Funding](https://guilfordcountync.gov/CBOs) (`guilford-county-cbo`)
 
 ## New
 
-- OJP FY 2026 Integrity in American Elections Grant Program (Bureau of Justice Assistance), due 2026-12-22 [grants.gov](https://www.grants.gov/search-results-detail/364097)
+- Advancing Gold Standard Science Notice of Funding Opportunity (Department of Housing and Urban Development), due 2027-05-15 [grants.gov](https://www.grants.gov/search-results-detail/364359)
+- FY 2027 Sports Visitor Program (Bureau Of Educational and Cultural Affairs), due 2027-03-09 [grants.gov](https://www.grants.gov/search-results-detail/364360)
+- 21st Century Conservation Service Corps – National Youth and Veteran Cooperative Agreements (National Park Service), due 2031-12-09 [grants.gov](https://www.grants.gov/search-results-detail/364361)
+- OJJDP FY 2026 Expanding Youth Access to Community-Based Treatment (Office of Juvenile Justice Delinquency Prevention), due 2026-12-10 [grants.gov](https://www.grants.gov/search-results-detail/364040)
 
 ## Closing in the next 3 weeks
 
-- 2026-12-08: BJA FY 2026 Postconviction Testing of DNA Evidence (Bureau of Justice Assistance)
-- 2026-12-08: Exploratory/Developmental Grants Related to the World Trade Center Health Program (R21) (Centers for Disease Control and Prevention - ERA)
-- 2026-12-08: Great Lakes Restoration Initiative: Community Forest and Open Space Conservation Program (Forest Service)
-- 2026-12-08: OJP FY 2026 Special Attorneys Program Round 12 (Bureau of Justice Assistance)
-- 2026-12-08: World Trade Center Health Program Mentored Research Scientist Career Development Award (K01) (Centers for Disease Control and Prevention - ERA)
-- 2026-12-09: Landmarks of History and Culture and Summer Institutes (National Endowment for the Humanities)
+- 2026-12-10: OJJDP FY 2026 Expanding Youth Access to Community-Based Treatment (Office of Juvenile Justice Delinquency Prevention)
 - 2026-12-11: Air Force Fiscal Year 2027 Young Investigator Program (YIP) (Air Force Office of Scientific Research)
 - 2026-12-14: Computational Modeling and Analysis of the Impact of Genomic Variation on Function (UM1, Clinical Trial Not Allowed) (National Institutes of Health)
 - 2026-12-14: Field Initiated Projects Program (Development) (Administration for Community Living)
@@ -55,6 +54,19 @@
 - 2026-12-22: Regional Excellence for Access to Comprehensive Care for Hemophilia Networks (REACH Networks) (Health Resources and Services Administration)
 - 2026-12-28: FY 2027 Crash Causal Factors Program (DOT-Federal Motor Carrier Safety Administration)
 - 2026-12-28: Fiscal Year 2026 Great American Digital Corridors (GADC) Program (DOT Federal Highway Administration)
+- 2026-12-30: Fiscal Year (FY) 2027 Service Area Competition (SAC) (Health Resources and Services Administration)
+- 2026-12-30: Fiscal Year (FY) 2027 Service Area Competition (SAC) (Health Resources and Services Administration)
+- 2026-12-30: Fiscal Year (FY) 2027 Service Area Competition (SAC) (Health Resources and Services Administration)
+- 2026-12-30: Fiscal Year 2024 Flood Mitigation Assistance Swift Current (Department of Homeland Security - FEMA)
+- 2026-12-30: NRL Long Range Broad Agency Announcement (BAA) for Basic and Applied Research (Naval Research Laboratory)
+- 2026-12-31: Expanded Surveillance for Pediatric Infectious Diseases (Centers for Disease Control and Prevention - ERA)
+- 2026-12-31: F26AS00083 Aquatic Invasive Species Grants to Great Lakes States - Fiscal Year 2026 Great Lakes Restoration Initiative (Fish and Wildlife Service)
+- 2026-12-31: F26AS00084 Aquatic Invasive Species Grants to Great Lakes Tribes - Fiscal Year 2026 Great Lakes Restoration Initiative (Fish and Wildlife Service)
+- 2026-12-31: F26AS00085 Aquatic Invasive Species Interjurisdictional Grants to the Great Lakes States and Tribes - Fiscal Year 2026 Great Lakes Restoration Initiative (Fish and Wildlife Service)
+- 2026-12-31: HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards (Health Resources and Services Administration)
+- 2026-12-31: Improving Protection against Influenza and Other Respiratory Pathogens: the US Flu VE Network (Centers for Disease Control and Prevention - ERA)
+- 2026-12-31: SEFSC Bluefin Tuna Research Program (DOC NOAA - ERA Production)
+- 2026-12-31: Technical Assistance and Training Grant Program (Rural Utilities Service)
 
 ## Pages the watcher could not check
 

@@ -1,6 +1,6 @@
-# Funnel for Example Youth Literacy Nonprofit, 2026-12-08
+# Funnel for Example Youth Literacy Nonprofit, 2026-12-10
 
-Checked **1048** opportunities: **13** apply now, **4** prepare for, **1031** skipped.
+Checked **1046** opportunities: **14** apply now, **4** prepare for, **1028** skipped.
 
 ## Apply now
 
@@ -28,13 +28,13 @@ Checked **1048** opportunities: **13** apply now, **4** prepare for, **1031** sk
   - Matches community-development
   - Odds: better (Local or state pool: fewer applicants)
 - **Resident Opportunity and Self-Sufficiency Service Coordinator (ROSS-SC) Program – Fiscal Year 2026** (Department of Housing and Urban Development, grant) [grants.gov](https://www.grants.gov/search-results-detail/361994)
-  - Due in 28 days
+  - Due in 26 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches community-development, education
   - Odds: fair (Competitive national pool)
 - **Fiscal Year (FY) 2027 AmeriCorps State and National Competitive Grants** (AmeriCorps, grant) [grants.gov](https://www.grants.gov/search-results-detail/363696)
-  - Due in 36 days
+  - Due in 34 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches community-development, education
@@ -51,6 +51,12 @@ Checked **1048** opportunities: **13** apply now, **4** prepare for, **1031** sk
   - Open to nonprofit applicants
   - Matches community-development
   - Only part of the area qualifies: check the address
+- **21st Century Conservation Service Corps – National Youth and Veteran Cooperative Agreements** (National Park Service, grant) [grants.gov](https://www.grants.gov/search-results-detail/364361)
+  - Due in 1825 days
+  - Plan your match: this program requires cost share
+  - Open to nonprofit applicants
+  - Matches education, youth-education
+  - Odds: fair (Competitive national pool)
 - **SBA Program for Investment in Microentrepreneurs (PRIME)** (US Small Business Administration, grant) [curated](https://simpler.grants.gov/opportunity/c55857c6-55ef-453b-b9ce-37c31ba73a5b)
   - Open or rolling
   - Open to nonprofit applicants
@@ -99,7 +105,7 @@ Checked **1048** opportunities: **13** apply now, **4** prepare for, **1031** sk
   - Matches community-development
   - Only part of the area qualifies: check the address
 - **Golden LEAF Open Grants Program** (Golden LEAF Foundation, grant) [curated](https://goldenleaf.org/funding-opportunities/open-grants/)
-  - Due in 16 days, but you need about 17. Get ready for the next round.
+  - Due in 14 days, but you need about 17. Get ready for the next round.
   - Get letters of support
   - Open to nonprofit applicants
   - Matches community-development
@@ -109,14 +115,14 @@ Checked **1048** opportunities: **13** apply now, **4** prepare for, **1031** sk
 
 | Reason | Count |
 | --- | ---: |
-| Only for | 718 |
-| No match to your focus areas | 123 |
-| Not open to nonprofits | 115 |
-| Closed | 29 |
-| Weak match | 23 |
+| Only for | 717 |
+| No match to your focus areas | 122 |
+| Not open to nonprofits | 113 |
+| Closed | 30 |
+| Weak match | 22 |
 | Outside your area | 12 |
 | Notice or request for information, not a funding call | 4 |
+| Not enough time | 3 |
 | For Alaska only | 3 |
-| Not enough time | 2 |
 | Too big for your budget | 1 |
 | For Guam only | 1 |
