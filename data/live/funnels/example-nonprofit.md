@@ -1,6 +1,6 @@
-# Funnel for Example Youth Literacy Nonprofit, 2026-12-10
+# Funnel for Example Youth Literacy Nonprofit, 2026-12-11
 
-Checked **1046** opportunities: **14** apply now, **4** prepare for, **1028** skipped.
+Checked **1053** opportunities: **15** apply now, **4** prepare for, **1034** skipped.
 
 ## Apply now
 
@@ -27,14 +27,8 @@ Checked **1046** opportunities: **14** apply now, **4** prepare for, **1028** sk
   - Open to nonprofit applicants
   - Matches community-development
   - Odds: better (Local or state pool: fewer applicants)
-- **Resident Opportunity and Self-Sufficiency Service Coordinator (ROSS-SC) Program – Fiscal Year 2026** (Department of Housing and Urban Development, grant) [grants.gov](https://www.grants.gov/search-results-detail/361994)
-  - Due in 26 days
-  - Plan your match: this program requires cost share
-  - Open to nonprofit applicants
-  - Matches community-development, education
-  - Odds: fair (Competitive national pool)
 - **Fiscal Year (FY) 2027 AmeriCorps State and National Competitive Grants** (AmeriCorps, grant) [grants.gov](https://www.grants.gov/search-results-detail/363696)
-  - Due in 34 days
+  - Due in 33 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches community-development, education
@@ -52,11 +46,23 @@ Checked **1046** opportunities: **14** apply now, **4** prepare for, **1028** sk
   - Matches community-development
   - Only part of the area qualifies: check the address
 - **21st Century Conservation Service Corps – National Youth and Veteran Cooperative Agreements** (National Park Service, grant) [grants.gov](https://www.grants.gov/search-results-detail/364361)
-  - Due in 1825 days
+  - Due in 1824 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches education, youth-education
   - Odds: fair (Competitive national pool)
+- **Early Head Start Expansion and Early Head Start - Child Care Partnership Grants in Multiple States** (Administration for Children and Families - OHS, grant) [grants.gov](https://www.grants.gov/search-results-detail/363792)
+  - Due in 87 days
+  - Plan your match: this program requires cost share
+  - Open to nonprofit applicants
+  - Matches low-income, youth-education
+  - Odds: long shot (the smallest award is more than twice your annual budget)
+- **Head Start/Early Head Grants in Multiple States** (Administration for Children and Families - OHS, grant) [grants.gov](https://www.grants.gov/search-results-detail/363791)
+  - Due in 87 days
+  - Plan your match: this program requires cost share
+  - Open to nonprofit applicants
+  - Matches low-income, youth-education
+  - Odds: long shot (the smallest award is more than twice your annual budget)
 - **SBA Program for Investment in Microentrepreneurs (PRIME)** (US Small Business Administration, grant) [curated](https://simpler.grants.gov/opportunity/c55857c6-55ef-453b-b9ce-37c31ba73a5b)
   - Open or rolling
   - Open to nonprofit applicants
@@ -105,7 +111,7 @@ Checked **1046** opportunities: **14** apply now, **4** prepare for, **1028** sk
   - Matches community-development
   - Only part of the area qualifies: check the address
 - **Golden LEAF Open Grants Program** (Golden LEAF Foundation, grant) [curated](https://goldenleaf.org/funding-opportunities/open-grants/)
-  - Due in 14 days, but you need about 17. Get ready for the next round.
+  - Due in 13 days, but you need about 17. Get ready for the next round.
   - Get letters of support
   - Open to nonprofit applicants
   - Matches community-development
@@ -115,14 +121,14 @@ Checked **1046** opportunities: **14** apply now, **4** prepare for, **1028** sk
 
 | Reason | Count |
 | --- | ---: |
-| Only for | 717 |
-| No match to your focus areas | 122 |
+| Only for | 723 |
+| No match to your focus areas | 124 |
 | Not open to nonprofits | 113 |
 | Closed | 30 |
 | Weak match | 22 |
 | Outside your area | 12 |
 | Notice or request for information, not a funding call | 4 |
-| Not enough time | 3 |
 | For Alaska only | 3 |
+| Not enough time | 1 |
 | Too big for your budget | 1 |
 | For Guam only | 1 |
