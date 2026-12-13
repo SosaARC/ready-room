@@ -1,29 +1,19 @@
-# Collector report, 2026-12-12
+# Collector report, 2026-12-13
 
 | Source | Records | Status |
 | --- | ---: | --- |
-| grants.gov | 994 | ok |
+| grants.gov | 990 | ok |
 | sbir.gov | 0 | unavailable |
 | sam.gov contracts | 0 | ok |
 | sam.gov assistance listings | 0 | ok |
 
-**994 open opportunities. 7 new since the last run, 2 closed or removed.**
+**990 open opportunities. 0 new since the last run, 4 closed or removed.**
 
 ## Curated pages that changed (re-check these in data/grants.json)
 
 - [NC IDEA SEED Grant](https://ncidea.org/nc-idea-seed/) (`nc-idea-seed`)
 - [NC IDEA MICRO Grant](https://ncidea.org/nc-idea-micro/) (`nc-idea-micro`)
 - [Forsyth County Community Grants](https://forsyth.cc/communitygrants/) (`forsyth-community-grants`)
-
-## New
-
-- Autism Secondary Data Analysis Research (Autism SDAR) (Health Resources and Services Administration), due 2027-04-30 [grants.gov](https://www.grants.gov/search-results-detail/364391)
-- Children and Youth with Special Health Care Needs Research Network (Health Resources and Services Administration), due 2027-04-30 [grants.gov](https://www.grants.gov/search-results-detail/363694)
-- OJP FY 2026 Special Attorneys Program Round 13 (Bureau of Justice Assistance), due 2027-01-06 [grants.gov](https://www.grants.gov/search-results-detail/364375)
-- Preventive Health and Health Services Block Grant - 2027 (Centers for Disease Control-PHIC), due 2027-04-13 [grants.gov](https://www.grants.gov/search-results-detail/364377)
-- FY 2026 Competitive Funding Opportunity: Accelerating Innovative Mobility Program (DOT - Federal Transit Administration), due 2027-02-09 [grants.gov](https://www.grants.gov/search-results-detail/364376)
-- Pediatric Emergency Care Applied Research Network (PECARN) (Health Resources and Services Administration), due 2027-04-30 [grants.gov](https://www.grants.gov/search-results-detail/364392)
-- Autism CARES Act National Interdisciplinary Training Resource Center (Health Resources and Services Administration), due 2027-04-30 [grants.gov](https://www.grants.gov/search-results-detail/364385)
 
 ## Closing in the next 3 weeks
 
