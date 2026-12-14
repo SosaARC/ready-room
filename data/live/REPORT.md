@@ -1,4 +1,4 @@
-# Collector report, 2026-12-13
+# Collector report, 2026-12-14
 
 | Source | Records | Status |
 | --- | ---: | --- |
@@ -7,13 +7,14 @@
 | sam.gov contracts | 0 | ok |
 | sam.gov assistance listings | 0 | ok |
 
-**990 open opportunities. 0 new since the last run, 4 closed or removed.**
+**990 open opportunities. 0 new since the last run, 0 closed or removed.**
 
 ## Curated pages that changed (re-check these in data/grants.json)
 
 - [NC IDEA SEED Grant](https://ncidea.org/nc-idea-seed/) (`nc-idea-seed`)
 - [NC IDEA MICRO Grant](https://ncidea.org/nc-idea-micro/) (`nc-idea-micro`)
 - [Forsyth County Community Grants](https://forsyth.cc/communitygrants/) (`forsyth-community-grants`)
+- [NC Agricultural Development and Farmland Preservation Trust Fund Grants](https://www.ncagr.gov/divisions/farmland-preservation/applicants) (`nc-adfp-trust-fund`)
 
 ## Closing in the next 3 weeks
 
@@ -47,6 +48,7 @@
 - 2026-12-31: SEFSC Bluefin Tuna Research Program (DOC NOAA - ERA Production)
 - 2026-12-31: Technical Assistance and Training Grant Program (Rural Utilities Service)
 - 2027-01-01: ERDC Broad Agency Announcement (Engineer Research and Development Center)
+- 2027-01-04: Residential Services for Unaccompanied Alien Children (Administration for Children and Families - ORR)
 
 ## Pages the watcher could not check
 
@@ -67,6 +69,7 @@
 - `hoh-small-business-grant`: robots.txt does not allow automated checks
 - `tory-burch-fellows`: robots.txt does not allow automated checks
 - `lowes-community-impact`: robots.txt does not allow automated checks
+- `davie-cf-community-grants`: robots.txt does not allow automated checks
 - `graham-facade-grant`: robots.txt does not allow automated checks
 - `elkin-facade-grant`: robots.txt does not allow automated checks
 - `thomasville-pace-facade`: HTTP Error 404: Not Found
