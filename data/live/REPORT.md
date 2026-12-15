@@ -1,28 +1,26 @@
-# Collector report, 2026-12-14
+# Collector report, 2026-12-15
 
 | Source | Records | Status |
 | --- | ---: | --- |
-| grants.gov | 990 | ok |
+| grants.gov | 980 | ok |
 | sbir.gov | 0 | unavailable |
 | sam.gov contracts | 0 | ok |
 | sam.gov assistance listings | 0 | ok |
 
-**990 open opportunities. 0 new since the last run, 0 closed or removed.**
+**980 open opportunities. 0 new since the last run, 10 closed or removed.**
 
 ## Curated pages that changed (re-check these in data/grants.json)
 
 - [NC IDEA SEED Grant](https://ncidea.org/nc-idea-seed/) (`nc-idea-seed`)
 - [NC IDEA MICRO Grant](https://ncidea.org/nc-idea-micro/) (`nc-idea-micro`)
 - [Forsyth County Community Grants](https://forsyth.cc/communitygrants/) (`forsyth-community-grants`)
-- [NC Agricultural Development and Farmland Preservation Trust Fund Grants](https://www.ncagr.gov/divisions/farmland-preservation/applicants) (`nc-adfp-trust-fund`)
+- [Foundation for a Healthy High Point Small Grants](https://www.healthyhighpoint.org/grantmaking/small-grants/) (`fhhp-small-grants`)
+- [Foundation for a Healthy High Point Impact Grants](https://www.healthyhighpoint.org/grantmaking/impact-grants/) (`fhhp-impact-grants`)
+- [Davie Community Foundation Community Grants](https://www.daviefoundation.org/grants/community/) (`davie-cf-community-grants`)
+- [NC Arts Council Project Support Grants](https://www.ncarts.org/grants-resources/grants-dashboard/project-support-grants) (`ncac-project-support`)
 
 ## Closing in the next 3 weeks
 
-- 2026-12-14: Computational Modeling and Analysis of the Impact of Genomic Variation on Function (UM1, Clinical Trial Not Allowed) (National Institutes of Health)
-- 2026-12-14: Genomic Variant Interactions With Other Variants Or The Environment (UM1 Clinical Trials Not Allowed) (National Institutes of Health)
-- 2026-12-14: IGVF Data and Coordinating Center (U24 Clinical trials Not Allowed) (National Institutes of Health)
-- 2026-12-14: Systematic Characterization of Genomic Variation to Assess Effects of Individual Variants on Genome Function and Phenotype (UM1 Clinical Trials Not Allowed) (National Institutes of Health)
-- 2026-12-14: US-Greece & US-UK Artist Exchange, FY 2027 (National Endowment for the Arts)
 - 2026-12-15: BJA FY26 State Criminal Alien Assistance Program (SCAAP) (Bureau of Justice Assistance)
 - 2026-12-15: Collections Stewardship (National Endowment for the Humanities)
 - 2026-12-15: Statistics (U.S. National Science Foundation)
@@ -49,6 +47,8 @@
 - 2026-12-31: Technical Assistance and Training Grant Program (Rural Utilities Service)
 - 2027-01-01: ERDC Broad Agency Announcement (Engineer Research and Development Center)
 - 2027-01-04: Residential Services for Unaccompanied Alien Children (Administration for Children and Families - ORR)
+- 2027-01-05: Cooperative Research Agreements Related to the World Trade Center Health Program (U01) (Centers for Disease Control and Prevention - ERA)
+- 2027-01-05: Resident Opportunity and Self-Sufficiency Service Coordinator (ROSS-SC) Program – Fiscal Year 2026 (Department of Housing and Urban Development)
 
 ## Pages the watcher could not check
 
@@ -69,7 +69,6 @@
 - `hoh-small-business-grant`: robots.txt does not allow automated checks
 - `tory-burch-fellows`: robots.txt does not allow automated checks
 - `lowes-community-impact`: robots.txt does not allow automated checks
-- `davie-cf-community-grants`: robots.txt does not allow automated checks
 - `graham-facade-grant`: robots.txt does not allow automated checks
 - `elkin-facade-grant`: robots.txt does not allow automated checks
 - `thomasville-pace-facade`: HTTP Error 404: Not Found
