@@ -2,24 +2,26 @@
 
 | Source | Records | Status |
 | --- | ---: | --- |
-| grants.gov | 984 | ok |
+| grants.gov | 983 | ok |
 | sbir.gov | 0 | unavailable |
 | sam.gov contracts | 0 | ok |
 | sam.gov assistance listings | 0 | ok |
 
-**984 open opportunities. 4 new since the last run, 0 closed or removed.**
+**983 open opportunities. 2 new since the last run, 3 closed or removed.**
 
 ## Curated pages that changed (re-check these in data/grants.json)
 
+- [NC IDEA SEED Grant](https://ncidea.org/nc-idea-seed/) (`nc-idea-seed`)
+- [NC IDEA MICRO Grant](https://ncidea.org/nc-idea-micro/) (`nc-idea-micro`)
+- [Mobile Sources Emissions Reductions Grant (MSERG)](https://www.deq.nc.gov/about/divisions/air-quality/motor-vehicles-and-air-quality/mobile-sources-emissions-reductions-grant) (`nc-deq-mserg`)
 - [Forsyth County Community Grants](https://forsyth.cc/communitygrants/) (`forsyth-community-grants`)
-- [Davie Community Foundation Community Grants](https://www.daviefoundation.org/grants/community/) (`davie-cf-community-grants`)
+- [Foundation for a Healthy High Point Small Grants](https://www.healthyhighpoint.org/grantmaking/small-grants/) (`fhhp-small-grants`)
+- [Foundation for a Healthy High Point Impact Grants](https://www.healthyhighpoint.org/grantmaking/impact-grants/) (`fhhp-impact-grants`)
 
 ## New
 
-- Solid fuel Oxidation Leveraging Increased power and energy Density by Design SBIR/STTR (SOLIDD SBIR/STTR) (Advanced Research Projects Agency Energy), due 2027-01-19 [grants.gov](https://www.grants.gov/search-results-detail/364409)
-- INnovations in Qubit Science for Fault Tolerant Quantum Computing (INQS) (Air Force Office of Scientific Research), due 2027-04-02 [grants.gov](https://www.grants.gov/search-results-detail/364407)
-- Pay-for-Performance Incentive Payments Program Round 2 (Employment and Training Administration), due 2027-04-01 [grants.gov](https://www.grants.gov/search-results-detail/364411)
-- Solid fuel Oxidation Leveraging Increased power and energy Density by Design (SOLIDD) (Advanced Research Projects Agency Energy), due 2027-01-19 [grants.gov](https://www.grants.gov/search-results-detail/364408)
+- Fiscal Year 2027 NOAA B-WET Program Competition for Multiple Regions (DOC NOAA - ERA Production), due 2027-03-01 [grants.gov](https://www.grants.gov/search-results-detail/364424)
+- Upward Bound Program (UB) (Office of Postsecondary Education), due 2027-02-01 [grants.gov](https://www.grants.gov/search-results-detail/364426)
 
 ## Closing in the next 3 weeks
 
@@ -27,7 +29,6 @@
 - 2026-12-16: Indian Housing Block Grant Competitive Program (IHBG-COMP) for FY 2026 (Department of Housing and Urban Development)
 - 2026-12-16: Public Humanities Projects (National Endowment for the Humanities)
 - 2026-12-16: Small Business Innovation Research (SBIR) program, Phase I (Administration for Community Living)
-- 2026-12-17: The Genesis Mission:  Transforming Science and Energy with AI (Office of Science)
 - 2026-12-19: Family-to-Family Health Information Centers (F2F HIC) (Health Resources and Services Administration)
 - 2026-12-22: OJP FY 2026 Integrity in American Elections Grant Program (Bureau of Justice Assistance)
 - 2026-12-22: Regional Excellence for Access to Comprehensive Care for Hemophilia Networks (REACH Networks) (Health Resources and Services Administration)
@@ -42,7 +43,6 @@
 - 2026-12-31: F26AS00084 Aquatic Invasive Species Grants to Great Lakes Tribes - Fiscal Year 2026 Great Lakes Restoration Initiative (Fish and Wildlife Service)
 - 2026-12-31: F26AS00085 Aquatic Invasive Species Interjurisdictional Grants to the Great Lakes States and Tribes - Fiscal Year 2026 Great Lakes Restoration Initiative (Fish and Wildlife Service)
 - 2026-12-31: Improving Protection against Influenza and Other Respiratory Pathogens: the US Flu VE Network (Centers for Disease Control and Prevention - ERA)
-- 2026-12-31: SEFSC Bluefin Tuna Research Program (DOC NOAA - ERA Production)
 - 2026-12-31: Technical Assistance and Training Grant Program (Rural Utilities Service)
 - 2027-01-01: ERDC Broad Agency Announcement (Engineer Research and Development Center)
 - 2027-01-04: Residential Services for Unaccompanied Alien Children (Administration for Children and Families - ORR)
@@ -75,6 +75,6 @@
 - `cone-health-community-grants`: robots.txt does not allow automated checks
 - `united-way-greensboro-grants`: HTTP Error 404: Not Found
 - `golden-leaf-economic-catalyst`: robots.txt does not allow automated checks
-- `duke-energy-small-business-microgrants`: HTTP Error 404: Not Found
+- `duke-energy-small-business-microgrants`: robots.txt does not allow automated checks
 - `allstate-main-street-grants`: HTTP Error 429: Too Many Requests
 - `pilot-small-business-growth-fund`: HTTP Error 429: Too Many Requests

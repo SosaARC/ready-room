@@ -1,6 +1,6 @@
 # Funnel for Example Youth Literacy Nonprofit, 2026-12-16
 
-Checked **1048** opportunities: **15** apply now, **4** prepare for, **1029** skipped.
+Checked **1047** opportunities: **15** apply now, **4** prepare for, **1028** skipped.
 
 ## Apply now
 
@@ -121,11 +121,11 @@ Checked **1048** opportunities: **15** apply now, **4** prepare for, **1029** sk
 
 | Reason | Count |
 | --- | ---: |
-| Only for | 715 |
+| Only for | 714 |
 | No match to your focus areas | 123 |
-| Not open to nonprofits | 117 |
-| Closed | 30 |
-| Weak match | 22 |
+| Not open to nonprofits | 116 |
+| Closed | 29 |
+| Weak match | 24 |
 | Outside your area | 12 |
 | Notice or request for information, not a funding call | 4 |
 | For Alaska only | 3 |

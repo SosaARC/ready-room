@@ -6192,143 +6192,6 @@
   "about": "The National Institute for Occupational Safety and Health (NIOSH) World Trade Center (WTC) Health Program K01 Award supports early-career investigators in developing independent research careers focused on improving the health and well-being of populations affected by the September 11, 2001, terrorist attacks (9/11). This award provides up to three years of mentored research and career development"
  },
  {
-  "id": "gg-364224",
-  "name": "BJA FY26 State Criminal Alien Assistance Program (SCAAP)",
-  "funder": "Bureau of Justice Assistance",
-  "level": "federal",
-  "region": "US",
-  "eligible_entities": [
-   "government"
-  ],
-  "focus": [
-   "justice"
-  ],
-  "amount_min": null,
-  "amount_max": 59000000,
-  "amount_text": "Up to $59,000,000",
-  "deadline": "2026-12-15",
-  "deadline_text": "",
-  "requirements": [
-   "Active SAM.gov registration (UEI) required to apply"
-  ],
-  "documents_typically_needed": [
-   "DUNS/UEI + SAM registration",
-   "budget"
-  ],
-  "is_loan": false,
-  "url": "https://www.grants.gov/search-results-detail/364224",
-  "verified_on": "2026-12-16",
-  "notes": "Grants.gov O-BJA-2026-172810. Assistance listing .",
-  "must_have_any": [],
-  "excludes_any": [],
-  "kind": "grant",
-  "area_check": false,
-  "min_years": null,
-  "employees_range": null,
-  "source": "grants.gov",
-  "source_id": "364224",
-  "type": "grant",
-  "first_seen": "2026-11-27",
-  "last_seen": "2026-12-16",
-  "award_ceiling": null,
-  "expected_awards": null,
-  "about": "This NOFO seeks applications for payments under the statutorily required State Criminal Alien Assistance Program (SCAAP) to eligible “states” and “units of local government” that incurred certain types of costs due to “incarceration” of “undocumented criminal aliens” during the July 1, 2024, through June 30, 2025, reporting period. OJP is committed to advancing work that furthers DOJ’s mission to "
- },
- {
-  "id": "gg-361480",
-  "name": "Collections Stewardship",
-  "funder": "National Endowment for the Humanities",
-  "level": "federal",
-  "region": "US",
-  "eligible_entities": [
-   "government",
-   "nonprofit",
-   "tribal"
-  ],
-  "focus": [
-   "arts"
-  ],
-  "amount_min": 50000,
-  "amount_max": 500000,
-  "amount_text": "$50,000 to $500,000",
-  "deadline": "2026-12-15",
-  "deadline_text": "",
-  "requirements": [
-   "Active SAM.gov registration (UEI) required to apply"
-  ],
-  "documents_typically_needed": [
-   "DUNS/UEI + SAM registration",
-   "budget"
-  ],
-  "is_loan": false,
-  "url": "https://www.grants.gov/search-results-detail/361480",
-  "verified_on": "2026-12-16",
-  "notes": "Grants.gov 20260511-PCS. Assistance listing .",
-  "must_have_any": [],
-  "excludes_any": [],
-  "kind": "grant",
-  "area_check": false,
-  "min_years": null,
-  "employees_range": null,
-  "source": "grants.gov",
-  "source_id": "361480",
-  "type": "grant",
-  "first_seen": "2026-11-27",
-  "last_seen": "2026-12-16",
-  "award_ceiling": null,
-  "expected_awards": 50,
-  "about": "The National Endowment for the Humanities (NEH) Division of Collections & Infrastructure is accepting applications for Collections Stewardship, a program to advance the preservation and availability of physical and digital collections important for research, teaching, and public engagement in the humanities. Planning and implementation projects may include conservation and preservation; digitizati"
- },
- {
-  "id": "gg-302271",
-  "name": "Statistics",
-  "funder": "U.S. National Science Foundation",
-  "level": "federal",
-  "region": "US",
-  "eligible_entities": [
-   "for-profit",
-   "government",
-   "individual",
-   "nonprofit",
-   "tribal"
-  ],
-  "focus": [
-   "research"
-  ],
-  "amount_min": null,
-  "amount_max": null,
-  "amount_text": "See notice",
-  "deadline": "2026-12-15",
-  "deadline_text": "",
-  "requirements": [
-   "Active SAM.gov registration (UEI) required to apply"
-  ],
-  "documents_typically_needed": [
-   "DUNS/UEI + SAM registration",
-   "budget"
-  ],
-  "is_loan": false,
-  "url": "https://www.grants.gov/search-results-detail/302271",
-  "verified_on": "2026-12-16",
-  "notes": "Grants.gov PD-18-1269. Assistance listing .",
-  "must_have_any": [
-   "research"
-  ],
-  "excludes_any": [],
-  "kind": "grant",
-  "area_check": false,
-  "min_years": null,
-  "employees_range": null,
-  "source": "grants.gov",
-  "source_id": "302271",
-  "type": "grant",
-  "first_seen": "2026-11-27",
-  "last_seen": "2026-12-16",
-  "award_ceiling": null,
-  "expected_awards": null,
-  "about": "The Statistics Program supports research in statistical theory and methods, including research in statistical methods for applications to any domain of science and engineering. The theory forms the base for statistical science. The methods are used for stochastic modeling, and the collection, analysis and interpretation of data. The methods characterize uncertainty in the data and facilitate advan"
- },
- {
   "id": "gg-362893",
   "name": "F26AS00104 State ANS Management Plan 2026",
   "funder": "Fish and Wildlife Service",
@@ -6505,56 +6368,6 @@
   "award_ceiling": null,
   "expected_awards": 11,
   "about": "The purpose of the Federal SBIR program is to stimulate technological innovation in the private sector, strengthen the role of small business in meeting Federal research or research and development (R/R&D) needs, and improve the return on investment from Federally-funded research for economic and social benefits to the nation. The specific purpose of ACL's SBIR program is to improve the lives of p"
- },
- {
-  "id": "gg-361526",
-  "name": "The Genesis Mission:  Transforming Science and Energy with AI",
-  "funder": "Office of Science",
-  "level": "federal",
-  "region": "US",
-  "eligible_entities": [
-   "for-profit",
-   "government",
-   "individual",
-   "nonprofit",
-   "tribal"
-  ],
-  "focus": [
-   "energy",
-   "research"
-  ],
-  "amount_min": 500000,
-  "amount_max": 16000000,
-  "amount_text": "$500,000 to $16,000,000",
-  "deadline": "2026-12-17",
-  "deadline_text": "",
-  "requirements": [
-   "Active SAM.gov registration (UEI) required to apply",
-   "Cost share or match required"
-  ],
-  "documents_typically_needed": [
-   "DUNS/UEI + SAM registration",
-   "budget"
-  ],
-  "is_loan": false,
-  "url": "https://www.grants.gov/search-results-detail/361526",
-  "verified_on": "2026-12-16",
-  "notes": "Grants.gov DE-FOA-0003612. Assistance listing .",
-  "must_have_any": [],
-  "excludes_any": [],
-  "kind": "grant",
-  "area_check": false,
-  "min_years": null,
-  "employees_range": null,
-  "source": "grants.gov",
-  "source_id": "361526",
-  "type": "grant",
-  "first_seen": "2026-11-27",
-  "last_seen": "2026-12-16",
-  "award_ceiling": null,
-  "expected_awards": null,
-  "cost_share": true,
-  "about": "The DOE Office of Science (SC), Office of Critical Minerals and Energy Innovation (CMEI), Office of Environmental Management (EM), Office of Nuclear Energy (NE), Office of Electricity (OE), and Hydrocarbons and Geothermal Office (HGEO) hereby announce interest in receiving applications from interdisciplinary teams addressing the Genesis Mission National Science and Technology Challenges to acceler"
  },
  {
   "id": "gg-363413",
@@ -7201,56 +7014,6 @@
   "award_ceiling": null,
   "expected_awards": 6,
   "about": "The purpose of this notice of funding opportunity (NOFO) is to continue the work of the US Influenza Vaccine Effectiveness (Flu VE) Network. Influenza and other respiratory pathogens are important causes of morbidity, mortality, and healthcare burden across the age spectrum. This network provides evidence needed to improve the effectiveness of influenza and other respiratory pathogen vaccines. You"
- },
- {
-  "id": "gg-363729",
-  "name": "SEFSC Bluefin Tuna Research Program",
-  "funder": "DOC NOAA - ERA Production",
-  "level": "federal",
-  "region": "US",
-  "eligible_entities": [
-   "for-profit",
-   "government",
-   "individual",
-   "nonprofit",
-   "tribal"
-  ],
-  "focus": [
-   "environment",
-   "research"
-  ],
-  "amount_min": 25000,
-  "amount_max": 300000,
-  "amount_text": "$25,000 to $300,000",
-  "deadline": "2026-12-31",
-  "deadline_text": "",
-  "requirements": [
-   "Active SAM.gov registration (UEI) required to apply"
-  ],
-  "documents_typically_needed": [
-   "DUNS/UEI + SAM registration",
-   "budget"
-  ],
-  "is_loan": false,
-  "url": "https://www.grants.gov/search-results-detail/363729",
-  "verified_on": "2026-12-16",
-  "notes": "Grants.gov NOAA-NMFS-SE-2027-33642. Assistance listing . Eligibility: Eligible applicants may be institutions of higher education, nonprofits, commercial organizations, individuals, and state, local, and Indian Tribal governments. Federal agencies or institutions are no",
-  "must_have_any": [
-   "research"
-  ],
-  "excludes_any": [],
-  "kind": "grant",
-  "area_check": false,
-  "min_years": null,
-  "employees_range": null,
-  "source": "grants.gov",
-  "source_id": "363729",
-  "type": "grant",
-  "first_seen": "2026-11-27",
-  "last_seen": "2026-12-16",
-  "award_ceiling": null,
-  "expected_awards": 5,
-  "about": "The objective of the program is to provide a basis for advancing science-based fisheries management for Atlantic bluefin tuna. Such advancement will depend upon improvements in understanding of the fisheries, total abundance, and biology of bluefin tuna, especially regarding the effects of mixing and movement between the eastern and western Atlantic populations. Contracting Parties to the Internat"
  },
  {
   "id": "gg-364019",
@@ -8906,6 +8669,56 @@
   "award_ceiling": null,
   "expected_awards": 11,
   "about": "The National Endowment for the Humanities (NEH) Division of Collections and Infrastructure is accepting applications for the National Digital Newspaper Program (NDNP). The purpose of this program is to create a national digital resource of historically significant newspapers published between 1690 and 1963, from all 56 states and U.S. jurisdictions. The Library of Congress (LOC) maintains this fre"
+ },
+ {
+  "id": "gg-363729",
+  "name": "SEFSC Bluefin Tuna Research Program",
+  "funder": "DOC NOAA - ERA Production",
+  "level": "federal",
+  "region": "US",
+  "eligible_entities": [
+   "for-profit",
+   "government",
+   "individual",
+   "nonprofit",
+   "tribal"
+  ],
+  "focus": [
+   "environment",
+   "research"
+  ],
+  "amount_min": 25000,
+  "amount_max": 300000,
+  "amount_text": "$25,000 to $300,000",
+  "deadline": "2027-01-13",
+  "deadline_text": "",
+  "requirements": [
+   "Active SAM.gov registration (UEI) required to apply"
+  ],
+  "documents_typically_needed": [
+   "DUNS/UEI + SAM registration",
+   "budget"
+  ],
+  "is_loan": false,
+  "url": "https://www.grants.gov/search-results-detail/363729",
+  "verified_on": "2026-12-16",
+  "notes": "Grants.gov NOAA-NMFS-SE-2027-33642. Assistance listing . Eligibility: Eligible applicants may be institutions of higher education, nonprofits, commercial organizations, individuals, and state, local, and Indian Tribal governments. Federal agencies or institutions are no",
+  "must_have_any": [
+   "research"
+  ],
+  "excludes_any": [],
+  "kind": "grant",
+  "area_check": false,
+  "min_years": null,
+  "employees_range": null,
+  "source": "grants.gov",
+  "source_id": "363729",
+  "type": "grant",
+  "first_seen": "2026-11-27",
+  "last_seen": "2026-12-16",
+  "award_ceiling": null,
+  "expected_awards": 5,
+  "about": "The objective of the program is to provide a basis for advancing science-based fisheries management for Atlantic bluefin tuna. Such advancement will depend upon improvements in understanding of the fisheries, total abundance, and biology of bluefin tuna, especially regarding the effects of mixing and movement between the eastern and western Atlantic populations. Contracting Parties to the Internat"
  },
  {
   "id": "gg-348260",
@@ -12147,6 +11960,51 @@
   "about": "The U.S. Geological Survey (USGS) Landslide Hazards Program announces a funding opportunity under the Cooperative Landslide Hazard Mapping and Assessment Program, established by the National Landslide Preparedness Act (Public Law 116-323). This program provides resources to assist state, local, Tribal, and territorial governments in reducing landslide risk through hazard mapping, risk assessments,"
  },
  {
+  "id": "gg-364426",
+  "name": "Upward Bound Program (UB)",
+  "funder": "Office of Postsecondary Education",
+  "level": "federal",
+  "region": "US",
+  "eligible_entities": [
+   "government",
+   "nonprofit",
+   "tribal"
+  ],
+  "focus": [
+   "education"
+  ],
+  "amount_min": 300000,
+  "amount_max": 10000000,
+  "amount_text": "$300,000 to $10,000,000",
+  "deadline": "2027-02-01",
+  "deadline_text": "",
+  "requirements": [
+   "Active SAM.gov registration (UEI) required to apply"
+  ],
+  "documents_typically_needed": [
+   "DUNS/UEI + SAM registration",
+   "budget"
+  ],
+  "is_loan": false,
+  "url": "https://www.grants.gov/search-results-detail/364426",
+  "verified_on": "2026-12-16",
+  "notes": "Grants.gov ED-GRANT-27-014. Assistance listing . Eligibility: See funding opportunity for specific eligibility requirements.",
+  "must_have_any": [],
+  "excludes_any": [],
+  "kind": "grant",
+  "area_check": false,
+  "min_years": null,
+  "employees_range": null,
+  "source": "grants.gov",
+  "source_id": "364426",
+  "type": "grant",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "award_ceiling": null,
+  "expected_awards": 800,
+  "about": "Questions regarding this Funding Opportunity Announcement may be emailed to upwardbound@ed.gov . We encourage prospective applicants and interested parties to use the Grants.gov subscription option to register for future updates provided for this particular FOA."
+ },
+ {
   "id": "gg-364333",
   "name": "English Speakers Job Fair – Third Edition",
   "funder": "U.S. Mission to Morocco",
@@ -15169,6 +15027,52 @@
   "award_ceiling": null,
   "expected_awards": 5,
   "about": "The purpose of this forecast is to inform the research community that the NIH Common Fund, along with its partner NIH Institutes, Centers, and Offices, is planning to issue a notice of funding opportunity (NOFO) to support the continuation of the Bridge2AI program. Stage 1 of the Bridge2AI program produced unique, large-scale, valuable, and open resource, AI-ready datasets and best practices that "
+ },
+ {
+  "id": "gg-364424",
+  "name": "Fiscal Year 2027 NOAA B-WET Program Competition for Multiple Regions",
+  "funder": "DOC NOAA - ERA Production",
+  "level": "federal",
+  "region": "US",
+  "eligible_entities": [
+   "government",
+   "nonprofit",
+   "tribal"
+  ],
+  "focus": [
+   "education",
+   "research"
+  ],
+  "amount_min": null,
+  "amount_max": 99000,
+  "amount_text": "Up to $99,000",
+  "deadline": "2027-03-01",
+  "deadline_text": "",
+  "requirements": [
+   "Active SAM.gov registration (UEI) required to apply"
+  ],
+  "documents_typically_needed": [
+   "DUNS/UEI + SAM registration",
+   "budget"
+  ],
+  "is_loan": false,
+  "url": "https://www.grants.gov/search-results-detail/364424",
+  "verified_on": "2026-12-16",
+  "notes": "Grants.gov NOAA-SEC-OED-2027-35058. Assistance listing .",
+  "must_have_any": [],
+  "excludes_any": [],
+  "kind": "grant",
+  "area_check": false,
+  "min_years": null,
+  "employees_range": null,
+  "source": "grants.gov",
+  "source_id": "364424",
+  "type": "grant",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "award_ceiling": null,
+  "expected_awards": null,
+  "about": "NOAA's Office of Education is seeking applications under the Bay Watershed Education and Training (BWET) program. NOAA B-WET is a competitive grants program that enables partners to deliver high quality Science, Technology, Engineering, and Mathematics (STEM) education, strengthen teaching, foster student success and interest in learning, and empower students to implement environmental solutions, "
  },
  {
   "id": "gg-363653",
@@ -27816,6 +27720,56 @@
   "award_ceiling": null,
   "expected_awards": null,
   "about": "SC hereby announces its continuing interest in receiving applications for support of work in the following program areas: · Advanced Scientific Computing Research · Basic Energy Sciences · Biological and Environmental Research · Fusion Energy Sciences · High Energy and Nuclear Physics · Isotope R&D and Production. On September 3, 1992, DOE published in the Federal Register the Office of Energy Res"
+ },
+ {
+  "id": "gg-361526",
+  "name": "The Genesis Mission:  Transforming Science and Energy with AI",
+  "funder": "Office of Science",
+  "level": "federal",
+  "region": "US",
+  "eligible_entities": [
+   "for-profit",
+   "government",
+   "individual",
+   "nonprofit",
+   "tribal"
+  ],
+  "focus": [
+   "energy",
+   "research"
+  ],
+  "amount_min": 500000,
+  "amount_max": 16000000,
+  "amount_text": "$500,000 to $16,000,000",
+  "deadline": "2027-09-30",
+  "deadline_text": "",
+  "requirements": [
+   "Active SAM.gov registration (UEI) required to apply",
+   "Cost share or match required"
+  ],
+  "documents_typically_needed": [
+   "DUNS/UEI + SAM registration",
+   "budget"
+  ],
+  "is_loan": false,
+  "url": "https://www.grants.gov/search-results-detail/361526",
+  "verified_on": "2026-12-16",
+  "notes": "Grants.gov DE-FOA-0003612. Assistance listing .",
+  "must_have_any": [],
+  "excludes_any": [],
+  "kind": "grant",
+  "area_check": false,
+  "min_years": null,
+  "employees_range": null,
+  "source": "grants.gov",
+  "source_id": "361526",
+  "type": "grant",
+  "first_seen": "2026-11-27",
+  "last_seen": "2026-12-16",
+  "award_ceiling": null,
+  "expected_awards": null,
+  "cost_share": true,
+  "about": "The DOE Office of Science (SC), Office of Critical Minerals and Energy Innovation (CMEI), Office of Environmental Management (EM), Office of Nuclear Energy (NE), Office of Electricity (OE), and Hydrocarbons and Geothermal Office (HGEO) hereby announce interest in receiving applications from interdisciplinary teams addressing the Genesis Mission National Science and Technology Challenges to acceler"
  },
  {
   "id": "gg-364128",
