@@ -1,29 +1,28 @@
-# Collector report, 2026-12-15
+# Collector report, 2026-12-16
 
 | Source | Records | Status |
 | --- | ---: | --- |
-| grants.gov | 980 | ok |
+| grants.gov | 984 | ok |
 | sbir.gov | 0 | unavailable |
 | sam.gov contracts | 0 | ok |
 | sam.gov assistance listings | 0 | ok |
 
-**980 open opportunities. 0 new since the last run, 10 closed or removed.**
+**984 open opportunities. 4 new since the last run, 0 closed or removed.**
 
 ## Curated pages that changed (re-check these in data/grants.json)
 
-- [NC IDEA SEED Grant](https://ncidea.org/nc-idea-seed/) (`nc-idea-seed`)
-- [NC IDEA MICRO Grant](https://ncidea.org/nc-idea-micro/) (`nc-idea-micro`)
 - [Forsyth County Community Grants](https://forsyth.cc/communitygrants/) (`forsyth-community-grants`)
-- [Foundation for a Healthy High Point Small Grants](https://www.healthyhighpoint.org/grantmaking/small-grants/) (`fhhp-small-grants`)
-- [Foundation for a Healthy High Point Impact Grants](https://www.healthyhighpoint.org/grantmaking/impact-grants/) (`fhhp-impact-grants`)
 - [Davie Community Foundation Community Grants](https://www.daviefoundation.org/grants/community/) (`davie-cf-community-grants`)
-- [NC Arts Council Project Support Grants](https://www.ncarts.org/grants-resources/grants-dashboard/project-support-grants) (`ncac-project-support`)
+
+## New
+
+- Solid fuel Oxidation Leveraging Increased power and energy Density by Design SBIR/STTR (SOLIDD SBIR/STTR) (Advanced Research Projects Agency Energy), due 2027-01-19 [grants.gov](https://www.grants.gov/search-results-detail/364409)
+- INnovations in Qubit Science for Fault Tolerant Quantum Computing (INQS) (Air Force Office of Scientific Research), due 2027-04-02 [grants.gov](https://www.grants.gov/search-results-detail/364407)
+- Pay-for-Performance Incentive Payments Program Round 2 (Employment and Training Administration), due 2027-04-01 [grants.gov](https://www.grants.gov/search-results-detail/364411)
+- Solid fuel Oxidation Leveraging Increased power and energy Density by Design (SOLIDD) (Advanced Research Projects Agency Energy), due 2027-01-19 [grants.gov](https://www.grants.gov/search-results-detail/364408)
 
 ## Closing in the next 3 weeks
 
-- 2026-12-15: BJA FY26 State Criminal Alien Assistance Program (SCAAP) (Bureau of Justice Assistance)
-- 2026-12-15: Collections Stewardship (National Endowment for the Humanities)
-- 2026-12-15: Statistics (U.S. National Science Foundation)
 - 2026-12-16: F26AS00104 State ANS Management Plan 2026 (Fish and Wildlife Service)
 - 2026-12-16: Indian Housing Block Grant Competitive Program (IHBG-COMP) for FY 2026 (Department of Housing and Urban Development)
 - 2026-12-16: Public Humanities Projects (National Endowment for the Humanities)
@@ -49,6 +48,7 @@
 - 2027-01-04: Residential Services for Unaccompanied Alien Children (Administration for Children and Families - ORR)
 - 2027-01-05: Cooperative Research Agreements Related to the World Trade Center Health Program (U01) (Centers for Disease Control and Prevention - ERA)
 - 2027-01-05: Resident Opportunity and Self-Sufficiency Service Coordinator (ROSS-SC) Program – Fiscal Year 2026 (Department of Housing and Urban Development)
+- 2027-01-06: OJP FY 2026 Special Attorneys Program Round 13 (Bureau of Justice Assistance)
 
 ## Pages the watcher could not check
 
