@@ -1,34 +1,27 @@
-# Collector report, 2026-12-16
+# Collector report, 2026-12-17
 
 | Source | Records | Status |
 | --- | ---: | --- |
-| grants.gov | 983 | ok |
+| grants.gov | 982 | ok |
 | sbir.gov | 0 | unavailable |
 | sam.gov contracts | 0 | ok |
 | sam.gov assistance listings | 0 | ok |
 
-**983 open opportunities. 2 new since the last run, 3 closed or removed.**
+**982 open opportunities. 1 new since the last run, 2 closed or removed.**
 
 ## Curated pages that changed (re-check these in data/grants.json)
 
 - [NC IDEA SEED Grant](https://ncidea.org/nc-idea-seed/) (`nc-idea-seed`)
 - [NC IDEA MICRO Grant](https://ncidea.org/nc-idea-micro/) (`nc-idea-micro`)
-- [Mobile Sources Emissions Reductions Grant (MSERG)](https://www.deq.nc.gov/about/divisions/air-quality/motor-vehicles-and-air-quality/mobile-sources-emissions-reductions-grant) (`nc-deq-mserg`)
-- [Forsyth County Community Grants](https://forsyth.cc/communitygrants/) (`forsyth-community-grants`)
 - [Foundation for a Healthy High Point Small Grants](https://www.healthyhighpoint.org/grantmaking/small-grants/) (`fhhp-small-grants`)
 - [Foundation for a Healthy High Point Impact Grants](https://www.healthyhighpoint.org/grantmaking/impact-grants/) (`fhhp-impact-grants`)
 
 ## New
 
-- Fiscal Year 2027 NOAA B-WET Program Competition for Multiple Regions (DOC NOAA - ERA Production), due 2027-03-01 [grants.gov](https://www.grants.gov/search-results-detail/364424)
-- Upward Bound Program (UB) (Office of Postsecondary Education), due 2027-02-01 [grants.gov](https://www.grants.gov/search-results-detail/364426)
+- Public Health Crisis Response Cooperative Agreement (Centers for Disease Control - ORR), due 2027-02-15 [grants.gov](https://www.grants.gov/search-results-detail/364430)
 
 ## Closing in the next 3 weeks
 
-- 2026-12-16: F26AS00104 State ANS Management Plan 2026 (Fish and Wildlife Service)
-- 2026-12-16: Indian Housing Block Grant Competitive Program (IHBG-COMP) for FY 2026 (Department of Housing and Urban Development)
-- 2026-12-16: Public Humanities Projects (National Endowment for the Humanities)
-- 2026-12-16: Small Business Innovation Research (SBIR) program, Phase I (Administration for Community Living)
 - 2026-12-19: Family-to-Family Health Information Centers (F2F HIC) (Health Resources and Services Administration)
 - 2026-12-22: OJP FY 2026 Integrity in American Elections Grant Program (Bureau of Justice Assistance)
 - 2026-12-22: Regional Excellence for Access to Comprehensive Care for Hemophilia Networks (REACH Networks) (Health Resources and Services Administration)
@@ -49,11 +42,27 @@
 - 2027-01-05: Cooperative Research Agreements Related to the World Trade Center Health Program (U01) (Centers for Disease Control and Prevention - ERA)
 - 2027-01-05: Resident Opportunity and Self-Sufficiency Service Coordinator (ROSS-SC) Program – Fiscal Year 2026 (Department of Housing and Urban Development)
 - 2027-01-06: OJP FY 2026 Special Attorneys Program Round 13 (Bureau of Justice Assistance)
+- 2027-01-07: Academic-Industrial Partnerships (AIP) to Translate and Validate In Vivo Imaging Systems (R01 Clinical Trial Optional) (National Institutes of Health)
+- 2027-01-07: Accelerating Solutions to Improve Access and Quality of Empirically-Supported Practices for Youth Mental Health (R01 Clinical Trial Optional) (National Institutes of Health)
+- 2027-01-07: Cancer Prevention and Control Clinical Trials Grant Program (R01 Clinical Trial Required) (National Institutes of Health)
+- 2027-01-07: Data Driven Approaches to Crime and Traffic Safety (“DDACTS”) 2.0 (National Highway Traffic Safety Administration)
+- 2027-01-07: Developing novel theory and methods for understanding the genetic architecture of complex human traits (R21 Clinical Trial Not Allowed) (National Institutes of Health)
+- 2027-01-07: Intervention Research to Improve Native American Health (R01 Clinical Trial Optional) (National Institutes of Health)
+- 2027-01-07: Intervention Research to Improve Native American Health (R34 Clinical Trial Optional) (National Institutes of Health)
+- 2027-01-07: Interventions to expand cancer screening and preventive services to ADVANCE health in populations that experience health disparities (R01, Clinical Trial Required) (National Institutes of Health)
+- 2027-01-07: Mechanisms that Impact Cancer Risk with Use of Incretin Mimetics (R01 Clinical Trial Optional) (National Institutes of Health)
+- 2027-01-07: Mechanisms that Impact Cancer Risk with Use of Incretin Mimetics (R21 Clinical Trial Not Allowed) (National Institutes of Health)
+- 2027-01-07: National Cancer Institute's Investigator-Initiated Early Phase Clinical Trials for Cancer Treatment and Diagnosis (R01 Clinical Trial Required) (National Institutes of Health)
+- 2027-01-07: Personal Health Informatics for Delivering Actionable Insights to Individuals (R01 Clinical Trial Optional) (National Institutes of Health)
+- 2027-01-07: Population Approaches to Reducing Alcohol-related Cancer Risk (R01 Clinical Trial Optional) (National Institutes of Health)
+- 2027-01-07: Prevention and Intervention Approaches for Fetal Alcohol Spectrum Disorders (R34 Clinical Trial Optional) (National Institutes of Health)
 
 ## Pages the watcher could not check
 
 - `golden-leaf-open-grants`: robots.txt does not allow automated checks
 - `ptrc-wdb-iwt-ojt`: robots.txt does not allow automated checks
+- `forsyth-community-grants`: robots.txt does not allow automated checks
+- `forsyth-small-business-ida`: robots.txt does not allow automated checks
 - `ws-business-plan-contest`: robots.txt does not allow automated checks
 - `cfgg-grants`: robots.txt does not allow automated checks
 - `creative-greensboro-sustaining`: robots.txt does not allow automated checks
@@ -69,6 +78,7 @@
 - `hoh-small-business-grant`: robots.txt does not allow automated checks
 - `tory-burch-fellows`: robots.txt does not allow automated checks
 - `lowes-community-impact`: robots.txt does not allow automated checks
+- `davie-cf-community-grants`: robots.txt does not allow automated checks
 - `graham-facade-grant`: robots.txt does not allow automated checks
 - `elkin-facade-grant`: robots.txt does not allow automated checks
 - `thomasville-pace-facade`: HTTP Error 404: Not Found

@@ -1,6 +1,6 @@
-# Funnel for Example Youth Literacy Nonprofit, 2026-12-16
+# Funnel for Example Youth Literacy Nonprofit, 2026-12-17
 
-Checked **1047** opportunities: **15** apply now, **4** prepare for, **1028** skipped.
+Checked **1046** opportunities: **15** apply now, **4** prepare for, **1027** skipped.
 
 ## Apply now
 
@@ -28,7 +28,7 @@ Checked **1047** opportunities: **15** apply now, **4** prepare for, **1028** sk
   - Matches community-development
   - Odds: better (Local or state pool: fewer applicants)
 - **Fiscal Year (FY) 2027 AmeriCorps State and National Competitive Grants** (AmeriCorps, grant) [grants.gov](https://www.grants.gov/search-results-detail/363696)
-  - Due in 28 days
+  - Due in 27 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches community-development, education
@@ -46,19 +46,19 @@ Checked **1047** opportunities: **15** apply now, **4** prepare for, **1028** sk
   - Matches community-development
   - Only part of the area qualifies: check the address
 - **21st Century Conservation Service Corps – National Youth and Veteran Cooperative Agreements** (National Park Service, grant) [grants.gov](https://www.grants.gov/search-results-detail/364361)
-  - Due in 1819 days
+  - Due in 1818 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches education, youth-education
   - Odds: fair (Competitive national pool)
 - **Early Head Start Expansion and Early Head Start - Child Care Partnership Grants in Multiple States** (Administration for Children and Families - OHS, grant) [grants.gov](https://www.grants.gov/search-results-detail/363792)
-  - Due in 82 days
+  - Due in 81 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches low-income, youth-education
   - Odds: long shot (the smallest award is more than twice your annual budget)
 - **Head Start/Early Head Grants in Multiple States** (Administration for Children and Families - OHS, grant) [grants.gov](https://www.grants.gov/search-results-detail/363791)
-  - Due in 82 days
+  - Due in 81 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches low-income, youth-education
@@ -111,7 +111,7 @@ Checked **1047** opportunities: **15** apply now, **4** prepare for, **1028** sk
   - Matches community-development
   - Only part of the area qualifies: check the address
 - **Golden LEAF Open Grants Program** (Golden LEAF Foundation, grant) [curated](https://goldenleaf.org/funding-opportunities/open-grants/)
-  - Due in 8 days, but you need about 17. Get ready for the next round.
+  - Due in 7 days, but you need about 17. Get ready for the next round.
   - Get letters of support
   - Open to nonprofit applicants
   - Matches community-development
@@ -122,7 +122,7 @@ Checked **1047** opportunities: **15** apply now, **4** prepare for, **1028** sk
 | Reason | Count |
 | --- | ---: |
 | Only for | 714 |
-| No match to your focus areas | 123 |
+| No match to your focus areas | 122 |
 | Not open to nonprofits | 116 |
 | Closed | 29 |
 | Weak match | 24 |

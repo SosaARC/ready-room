@@ -1,6 +1,6 @@
-# Funnel for 5908 Logistics, 2026-12-16
+# Funnel for 5908 Logistics, 2026-12-17
 
-Checked **1047** opportunities: **4** apply now, **5** prepare for, **1038** skipped.
+Checked **1046** opportunities: **4** apply now, **5** prepare for, **1037** skipped.
 
 ## Apply now
 
@@ -66,11 +66,11 @@ Checked **1047** opportunities: **4** apply now, **5** prepare for, **1038** ski
 | Reason | Count |
 | --- | ---: |
 | Only for | 694 |
-| Nonprofits or governments only | 212 |
+| Nonprofits or governments only | 211 |
 | No match to your focus areas | 93 |
-| Closed | 19 |
+| Closed | 20 |
 | Outside your area | 6 |
-| Weak match | 5 |
 | Notice or request for information, not a funding call | 4 |
+| Weak match | 4 |
 | For Alaska only | 3 |
 | Excludes | 2 |
