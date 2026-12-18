@@ -1,24 +1,32 @@
-# Collector report, 2026-12-17
+# Collector report, 2026-12-18
 
 | Source | Records | Status |
 | --- | ---: | --- |
-| grants.gov | 982 | ok |
+| grants.gov | 990 | ok |
 | sbir.gov | 0 | unavailable |
 | sam.gov contracts | 0 | ok |
 | sam.gov assistance listings | 0 | ok |
 
-**982 open opportunities. 1 new since the last run, 2 closed or removed.**
+**990 open opportunities. 8 new since the last run, 0 closed or removed.**
 
 ## Curated pages that changed (re-check these in data/grants.json)
 
 - [NC IDEA SEED Grant](https://ncidea.org/nc-idea-seed/) (`nc-idea-seed`)
 - [NC IDEA MICRO Grant](https://ncidea.org/nc-idea-micro/) (`nc-idea-micro`)
+- [Forsyth County Community Grants](https://forsyth.cc/communitygrants/) (`forsyth-community-grants`)
 - [Foundation for a Healthy High Point Small Grants](https://www.healthyhighpoint.org/grantmaking/small-grants/) (`fhhp-small-grants`)
 - [Foundation for a Healthy High Point Impact Grants](https://www.healthyhighpoint.org/grantmaking/impact-grants/) (`fhhp-impact-grants`)
 
 ## New
 
-- Public Health Crisis Response Cooperative Agreement (Centers for Disease Control - ORR), due 2027-02-15 [grants.gov](https://www.grants.gov/search-results-detail/364430)
+- Celebrating 250 years of bilateral U.S. – Morocco relations (U.S. Mission to Morocco), due 2027-02-16 [grants.gov](https://www.grants.gov/search-results-detail/364432)
+- Medication-Assisted Treatment - Prescription Drug and Opioid Addiction (Substance Abuse and Mental Health Services Adminis) [grants.gov](https://www.grants.gov/search-results-detail/364449)
+- Strategic Prevention Framework - Partnerships for Success for Communities/Tribes (Substance Abuse and Mental Health Services Adminis) [grants.gov](https://www.grants.gov/search-results-detail/364451)
+- Targeted Capacity Expansion – Treatment and Recovery (Substance Abuse and Mental Health Services Adminis) [grants.gov](https://www.grants.gov/search-results-detail/364453)
+- First Responders-Comprehensive Addiction and Recovery Act (Substance Abuse and Mental Health Services Adminis) [grants.gov](https://www.grants.gov/search-results-detail/364173)
+- Strategic Prevention Framework - Partnerships for Success for States (Substance Abuse and Mental Health Services Adminis) [grants.gov](https://www.grants.gov/search-results-detail/364452)
+- Fire Science Innovations through Research and Education (FIRE) (U.S. National Science Foundation) [grants.gov](https://www.grants.gov/search-results-detail/364440)
+- Applied Regulatory Science Research to Improve Outcomes for Older Adults with Cancer (Food and Drug Administration) [grants.gov](https://www.grants.gov/search-results-detail/364433)
 
 ## Closing in the next 3 weeks
 
@@ -56,13 +64,17 @@
 - 2027-01-07: Personal Health Informatics for Delivering Actionable Insights to Individuals (R01 Clinical Trial Optional) (National Institutes of Health)
 - 2027-01-07: Population Approaches to Reducing Alcohol-related Cancer Risk (R01 Clinical Trial Optional) (National Institutes of Health)
 - 2027-01-07: Prevention and Intervention Approaches for Fetal Alcohol Spectrum Disorders (R34 Clinical Trial Optional) (National Institutes of Health)
+- 2027-01-08: Fiscal Year (FY) 2027 Service Area Competition (SAC) (Health Resources and Services Administration)
+- 2027-01-08: Fiscal Year (FY) 2027 Service Area Competition (SAC) (Health Resources and Services Administration)
+- 2027-01-08: Gabriella Miller Kids First Training and Outreach Core (U24 Clinical Trial Not Allowed) (National Institutes of Health)
+- 2027-01-08: Genomic Data Generation Center for the Gabriella Miller Kids First Pediatric Research Program (U24 Clinical Trial Not Allowed) (National Institutes of Health)
+- 2027-01-08: Single Source: Continued Development of the Gabriella Miller Kids First Pediatric Data Resource Center (U2C Clinical Trial Not Allowed) (National Institutes of Health)
+- 2027-01-08: Women's Initiative for Screening and Health (WISH) (Health Resources and Services Administration)
 
 ## Pages the watcher could not check
 
 - `golden-leaf-open-grants`: robots.txt does not allow automated checks
 - `ptrc-wdb-iwt-ojt`: robots.txt does not allow automated checks
-- `forsyth-community-grants`: robots.txt does not allow automated checks
-- `forsyth-small-business-ida`: robots.txt does not allow automated checks
 - `ws-business-plan-contest`: robots.txt does not allow automated checks
 - `cfgg-grants`: robots.txt does not allow automated checks
 - `creative-greensboro-sustaining`: robots.txt does not allow automated checks
@@ -78,13 +90,12 @@
 - `hoh-small-business-grant`: robots.txt does not allow automated checks
 - `tory-burch-fellows`: robots.txt does not allow automated checks
 - `lowes-community-impact`: robots.txt does not allow automated checks
-- `davie-cf-community-grants`: robots.txt does not allow automated checks
 - `graham-facade-grant`: robots.txt does not allow automated checks
 - `elkin-facade-grant`: robots.txt does not allow automated checks
 - `thomasville-pace-facade`: HTTP Error 404: Not Found
 - `cone-health-community-grants`: robots.txt does not allow automated checks
 - `united-way-greensboro-grants`: HTTP Error 404: Not Found
 - `golden-leaf-economic-catalyst`: robots.txt does not allow automated checks
-- `duke-energy-small-business-microgrants`: robots.txt does not allow automated checks
+- `duke-energy-small-business-microgrants`: HTTP Error 404: Not Found
 - `allstate-main-street-grants`: HTTP Error 429: Too Many Requests
 - `pilot-small-business-growth-fund`: HTTP Error 429: Too Many Requests
