@@ -1,13 +1,13 @@
-# Collector report, 2026-12-18
+# Collector report, 2026-12-19
 
 | Source | Records | Status |
 | --- | ---: | --- |
-| grants.gov | 990 | ok |
+| grants.gov | 994 | ok |
 | sbir.gov | 0 | unavailable |
 | sam.gov contracts | 0 | ok |
 | sam.gov assistance listings | 0 | ok |
 
-**990 open opportunities. 8 new since the last run, 0 closed or removed.**
+**994 open opportunities. 5 new since the last run, 1 closed or removed.**
 
 ## Curated pages that changed (re-check these in data/grants.json)
 
@@ -16,17 +16,15 @@
 - [Forsyth County Community Grants](https://forsyth.cc/communitygrants/) (`forsyth-community-grants`)
 - [Foundation for a Healthy High Point Small Grants](https://www.healthyhighpoint.org/grantmaking/small-grants/) (`fhhp-small-grants`)
 - [Foundation for a Healthy High Point Impact Grants](https://www.healthyhighpoint.org/grantmaking/impact-grants/) (`fhhp-impact-grants`)
+- [Davie Community Foundation Community Grants](https://www.daviefoundation.org/grants/community/) (`davie-cf-community-grants`)
 
 ## New
 
-- Celebrating 250 years of bilateral U.S. – Morocco relations (U.S. Mission to Morocco), due 2027-02-16 [grants.gov](https://www.grants.gov/search-results-detail/364432)
-- Medication-Assisted Treatment - Prescription Drug and Opioid Addiction (Substance Abuse and Mental Health Services Adminis) [grants.gov](https://www.grants.gov/search-results-detail/364449)
-- Strategic Prevention Framework - Partnerships for Success for Communities/Tribes (Substance Abuse and Mental Health Services Adminis) [grants.gov](https://www.grants.gov/search-results-detail/364451)
-- Targeted Capacity Expansion – Treatment and Recovery (Substance Abuse and Mental Health Services Adminis) [grants.gov](https://www.grants.gov/search-results-detail/364453)
-- First Responders-Comprehensive Addiction and Recovery Act (Substance Abuse and Mental Health Services Adminis) [grants.gov](https://www.grants.gov/search-results-detail/364173)
-- Strategic Prevention Framework - Partnerships for Success for States (Substance Abuse and Mental Health Services Adminis) [grants.gov](https://www.grants.gov/search-results-detail/364452)
-- Fire Science Innovations through Research and Education (FIRE) (U.S. National Science Foundation) [grants.gov](https://www.grants.gov/search-results-detail/364440)
-- Applied Regulatory Science Research to Improve Outcomes for Older Adults with Cancer (Food and Drug Administration) [grants.gov](https://www.grants.gov/search-results-detail/364433)
+- BJA FY 2026 Veterans Treatment Court Training and Technical Assistance Program (Bureau of Justice Assistance), due 2027-02-08 [grants.gov](https://www.grants.gov/search-results-detail/364458)
+- Grants to Expand Substance Use Disorder Treatment Capacity in Adult and Family Treatment Drug Courts (Substance Abuse and Mental Health Services Adminis) [grants.gov](https://www.grants.gov/search-results-detail/364454)
+- Preventing Drug Overdoses: Community Prevention and Response (Substance Abuse and Mental Health Services Adminis) [grants.gov](https://www.grants.gov/search-results-detail/364456)
+- 2028 Summer Olympics and Paralympics (2028 Olympic Games) Games Grant Program (Department of Homeland Security - FEMA), due 2027-02-01 [grants.gov](https://www.grants.gov/search-results-detail/364431)
+- F27AS00034 Yukon River Salmon Research and Management (R&M) Assistance (Fish and Wildlife Service), due 2027-02-16 [grants.gov](https://www.grants.gov/search-results-detail/364459)
 
 ## Closing in the next 3 weeks
 
