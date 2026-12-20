@@ -1,4 +1,4 @@
-# Collector report, 2026-12-19
+# Collector report, 2026-12-20
 
 | Source | Records | Status |
 | --- | ---: | --- |
@@ -7,7 +7,7 @@
 | sam.gov contracts | 0 | ok |
 | sam.gov assistance listings | 0 | ok |
 
-**994 open opportunities. 5 new since the last run, 1 closed or removed.**
+**994 open opportunities. 0 new since the last run, 0 closed or removed.**
 
 ## Curated pages that changed (re-check these in data/grants.json)
 
@@ -18,17 +18,8 @@
 - [Foundation for a Healthy High Point Impact Grants](https://www.healthyhighpoint.org/grantmaking/impact-grants/) (`fhhp-impact-grants`)
 - [Davie Community Foundation Community Grants](https://www.daviefoundation.org/grants/community/) (`davie-cf-community-grants`)
 
-## New
-
-- BJA FY 2026 Veterans Treatment Court Training and Technical Assistance Program (Bureau of Justice Assistance), due 2027-02-08 [grants.gov](https://www.grants.gov/search-results-detail/364458)
-- Grants to Expand Substance Use Disorder Treatment Capacity in Adult and Family Treatment Drug Courts (Substance Abuse and Mental Health Services Adminis) [grants.gov](https://www.grants.gov/search-results-detail/364454)
-- Preventing Drug Overdoses: Community Prevention and Response (Substance Abuse and Mental Health Services Adminis) [grants.gov](https://www.grants.gov/search-results-detail/364456)
-- 2028 Summer Olympics and Paralympics (2028 Olympic Games) Games Grant Program (Department of Homeland Security - FEMA), due 2027-02-01 [grants.gov](https://www.grants.gov/search-results-detail/364431)
-- F27AS00034 Yukon River Salmon Research and Management (R&M) Assistance (Fish and Wildlife Service), due 2027-02-16 [grants.gov](https://www.grants.gov/search-results-detail/364459)
-
 ## Closing in the next 3 weeks
 
-- 2026-12-19: Family-to-Family Health Information Centers (F2F HIC) (Health Resources and Services Administration)
 - 2026-12-22: OJP FY 2026 Integrity in American Elections Grant Program (Bureau of Justice Assistance)
 - 2026-12-22: Regional Excellence for Access to Comprehensive Care for Hemophilia Networks (REACH Networks) (Health Resources and Services Administration)
 - 2026-12-28: FY 2027 Crash Causal Factors Program (DOT-Federal Motor Carrier Safety Administration)
