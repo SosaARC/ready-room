@@ -1,13 +1,13 @@
-# Collector report, 2026-12-20
+# Collector report, 2026-12-21
 
 | Source | Records | Status |
 | --- | ---: | --- |
-| grants.gov | 994 | ok |
+| grants.gov | 996 | ok |
 | sbir.gov | 0 | unavailable |
 | sam.gov contracts | 0 | ok |
 | sam.gov assistance listings | 0 | ok |
 
-**994 open opportunities. 0 new since the last run, 0 closed or removed.**
+**996 open opportunities. 2 new since the last run, 0 closed or removed.**
 
 ## Curated pages that changed (re-check these in data/grants.json)
 
@@ -16,10 +16,16 @@
 - [Forsyth County Community Grants](https://forsyth.cc/communitygrants/) (`forsyth-community-grants`)
 - [Foundation for a Healthy High Point Small Grants](https://www.healthyhighpoint.org/grantmaking/small-grants/) (`fhhp-small-grants`)
 - [Foundation for a Healthy High Point Impact Grants](https://www.healthyhighpoint.org/grantmaking/impact-grants/) (`fhhp-impact-grants`)
-- [Davie Community Foundation Community Grants](https://www.daviefoundation.org/grants/community/) (`davie-cf-community-grants`)
+
+## New
+
+- OJJDP FY 2026 Strategies to Support Children Exposed to Violence (Office of Juvenile Justice Delinquency Prevention), due 2026-12-22 [grants.gov](https://www.grants.gov/search-results-detail/364056)
+- OJJDP FY 2026 Second Chance Act Youth Reentry Program (Office of Juvenile Justice Delinquency Prevention), due 2026-12-22 [grants.gov](https://www.grants.gov/search-results-detail/363961)
 
 ## Closing in the next 3 weeks
 
+- 2026-12-22: OJJDP FY 2026 Second Chance Act Youth Reentry Program (Office of Juvenile Justice Delinquency Prevention)
+- 2026-12-22: OJJDP FY 2026 Strategies to Support Children Exposed to Violence (Office of Juvenile Justice Delinquency Prevention)
 - 2026-12-22: OJP FY 2026 Integrity in American Elections Grant Program (Bureau of Justice Assistance)
 - 2026-12-22: Regional Excellence for Access to Comprehensive Care for Hemophilia Networks (REACH Networks) (Health Resources and Services Administration)
 - 2026-12-28: FY 2027 Crash Causal Factors Program (DOT-Federal Motor Carrier Safety Administration)
@@ -27,7 +33,6 @@
 - 2026-12-30: Fiscal Year (FY) 2027 Service Area Competition (SAC) (Health Resources and Services Administration)
 - 2026-12-30: Fiscal Year (FY) 2027 Service Area Competition (SAC) (Health Resources and Services Administration)
 - 2026-12-30: Fiscal Year 2024 Flood Mitigation Assistance Swift Current (Department of Homeland Security - FEMA)
-- 2026-12-30: NRL Long Range Broad Agency Announcement (BAA) for Basic and Applied Research (Naval Research Laboratory)
 - 2026-12-31: Expanded Surveillance for Pediatric Infectious Diseases (Centers for Disease Control and Prevention - ERA)
 - 2026-12-31: F26AS00083 Aquatic Invasive Species Grants to Great Lakes States - Fiscal Year 2026 Great Lakes Restoration Initiative (Fish and Wildlife Service)
 - 2026-12-31: F26AS00084 Aquatic Invasive Species Grants to Great Lakes Tribes - Fiscal Year 2026 Great Lakes Restoration Initiative (Fish and Wildlife Service)
@@ -59,6 +64,11 @@
 - 2027-01-08: Genomic Data Generation Center for the Gabriella Miller Kids First Pediatric Research Program (U24 Clinical Trial Not Allowed) (National Institutes of Health)
 - 2027-01-08: Single Source: Continued Development of the Gabriella Miller Kids First Pediatric Data Resource Center (U2C Clinical Trial Not Allowed) (National Institutes of Health)
 - 2027-01-08: Women's Initiative for Screening and Health (WISH) (Health Resources and Services Administration)
+- 2027-01-11: Discovery of the Genetic Basis of Childhood Cancers and of Congenital Anomalies: Gabriella Miller Kids First Pediatric Research Program (X01 Clinical Trial Not Allowed) (National Institutes of Health)
+- 2027-01-11: Glioblastoma Therapeutics Network (GTN) (U19 Clinical Trial Required) (National Institutes of Health)
+- 2027-01-11: Harvest to Hallways: National School Lunch Program, Equipment Assistance Grants (Food and Nutrition Service)
+- 2027-01-11: NIH Specialized Center Grant (Parent P50) (National Institutes of Health)
+- 2027-01-11: Title X Family Planning Services Grants (Office of the Assistant Secretary for Health)
 
 ## Pages the watcher could not check
 
@@ -79,6 +89,7 @@
 - `hoh-small-business-grant`: robots.txt does not allow automated checks
 - `tory-burch-fellows`: robots.txt does not allow automated checks
 - `lowes-community-impact`: robots.txt does not allow automated checks
+- `davie-cf-community-grants`: robots.txt does not allow automated checks
 - `graham-facade-grant`: robots.txt does not allow automated checks
 - `elkin-facade-grant`: robots.txt does not allow automated checks
 - `thomasville-pace-facade`: HTTP Error 404: Not Found
