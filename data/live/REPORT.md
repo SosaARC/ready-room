@@ -1,32 +1,32 @@
-# Collector report, 2026-12-21
+# Collector report, 2026-12-22
 
 | Source | Records | Status |
 | --- | ---: | --- |
-| grants.gov | 996 | ok |
+| grants.gov | 1001 | ok |
 | sbir.gov | 0 | unavailable |
 | sam.gov contracts | 0 | ok |
 | sam.gov assistance listings | 0 | ok |
 
-**996 open opportunities. 2 new since the last run, 0 closed or removed.**
+**1001 open opportunities. 5 new since the last run, 0 closed or removed.**
 
 ## Curated pages that changed (re-check these in data/grants.json)
 
-- [NC IDEA SEED Grant](https://ncidea.org/nc-idea-seed/) (`nc-idea-seed`)
-- [NC IDEA MICRO Grant](https://ncidea.org/nc-idea-micro/) (`nc-idea-micro`)
 - [Forsyth County Community Grants](https://forsyth.cc/communitygrants/) (`forsyth-community-grants`)
-- [Foundation for a Healthy High Point Small Grants](https://www.healthyhighpoint.org/grantmaking/small-grants/) (`fhhp-small-grants`)
-- [Foundation for a Healthy High Point Impact Grants](https://www.healthyhighpoint.org/grantmaking/impact-grants/) (`fhhp-impact-grants`)
+- [Walmart Spark Good Local Grants](https://walmart.org/how-we-give/program-guidelines/spark-good-local-grants-guidelines) (`walmart-spark-good`)
+- [Davie Community Foundation Community Grants](https://www.daviefoundation.org/grants/community/) (`davie-cf-community-grants`)
 
 ## New
 
-- OJJDP FY 2026 Strategies to Support Children Exposed to Violence (Office of Juvenile Justice Delinquency Prevention), due 2026-12-22 [grants.gov](https://www.grants.gov/search-results-detail/364056)
-- OJJDP FY 2026 Second Chance Act Youth Reentry Program (Office of Juvenile Justice Delinquency Prevention), due 2026-12-22 [grants.gov](https://www.grants.gov/search-results-detail/363961)
+- Great Lakes Restoration Initiative: Forest Restoration Grant Program (Forest Service), due 2027-04-05 [grants.gov](https://www.grants.gov/search-results-detail/363737)
+- Great Lakes Restoration Initiative: Cooperative Weed Management Area Grant Program (Forest Service), due 2027-04-05 [grants.gov](https://www.grants.gov/search-results-detail/363753)
+- Organic Certification Cost Share Program (Farm Service Agency), due 2027-01-20 [grants.gov](https://www.grants.gov/search-results-detail/364470)
+- Organic Certification Cost Share Program (Farm Service Agency), due 2027-01-20 [grants.gov](https://www.grants.gov/search-results-detail/364469)
+- Advancing Aging Network Capacity to Recognize and Support Family, Kinship and Tribal Caregivers (Administration for Community Living), due 2027-05-01 [grants.gov](https://www.grants.gov/search-results-detail/364472)
 
 ## Closing in the next 3 weeks
 
 - 2026-12-22: OJJDP FY 2026 Second Chance Act Youth Reentry Program (Office of Juvenile Justice Delinquency Prevention)
 - 2026-12-22: OJJDP FY 2026 Strategies to Support Children Exposed to Violence (Office of Juvenile Justice Delinquency Prevention)
-- 2026-12-22: OJP FY 2026 Integrity in American Elections Grant Program (Bureau of Justice Assistance)
 - 2026-12-22: Regional Excellence for Access to Comprehensive Care for Hemophilia Networks (REACH Networks) (Health Resources and Services Administration)
 - 2026-12-28: FY 2027 Crash Causal Factors Program (DOT-Federal Motor Carrier Safety Administration)
 - 2026-12-30: Fiscal Year (FY) 2027 Service Area Competition (SAC) (Health Resources and Services Administration)
@@ -42,6 +42,7 @@
 - 2027-01-01: ERDC Broad Agency Announcement (Engineer Research and Development Center)
 - 2027-01-04: Residential Services for Unaccompanied Alien Children (Administration for Children and Families - ORR)
 - 2027-01-05: Cooperative Research Agreements Related to the World Trade Center Health Program (U01) (Centers for Disease Control and Prevention - ERA)
+- 2027-01-05: OJP FY 2026 Integrity in American Elections Grant Program (Bureau of Justice Assistance)
 - 2027-01-05: Resident Opportunity and Self-Sufficiency Service Coordinator (ROSS-SC) Program – Fiscal Year 2026 (Department of Housing and Urban Development)
 - 2027-01-06: OJP FY 2026 Special Attorneys Program Round 13 (Bureau of Justice Assistance)
 - 2027-01-07: Academic-Industrial Partnerships (AIP) to Translate and Validate In Vivo Imaging Systems (R01 Clinical Trial Optional) (National Institutes of Health)
@@ -89,7 +90,6 @@
 - `hoh-small-business-grant`: robots.txt does not allow automated checks
 - `tory-burch-fellows`: robots.txt does not allow automated checks
 - `lowes-community-impact`: robots.txt does not allow automated checks
-- `davie-cf-community-grants`: robots.txt does not allow automated checks
 - `graham-facade-grant`: robots.txt does not allow automated checks
 - `elkin-facade-grant`: robots.txt does not allow automated checks
 - `thomasville-pace-facade`: HTTP Error 404: Not Found
