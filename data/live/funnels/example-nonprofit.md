@@ -1,6 +1,6 @@
-# Funnel for Example Youth Literacy Nonprofit, 2026-12-22
+# Funnel for Example Youth Literacy Nonprofit, 2026-12-23
 
-Checked **1065** opportunities: **14** apply now, **4** prepare for, **1047** skipped.
+Checked **1064** opportunities: **14** apply now, **4** prepare for, **1046** skipped.
 
 ## Apply now
 
@@ -40,19 +40,19 @@ Checked **1065** opportunities: **14** apply now, **4** prepare for, **1047** sk
   - Matches community-development
   - Only part of the area qualifies: check the address
 - **21st Century Conservation Service Corps – National Youth and Veteran Cooperative Agreements** (National Park Service, grant) [grants.gov](https://www.grants.gov/search-results-detail/364361)
-  - Due in 1813 days
+  - Due in 1812 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches education, youth-education
   - Odds: fair (Competitive national pool)
 - **Early Head Start Expansion and Early Head Start - Child Care Partnership Grants in Multiple States** (Administration for Children and Families - OHS, grant) [grants.gov](https://www.grants.gov/search-results-detail/363792)
-  - Due in 76 days
+  - Due in 75 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches low-income, youth-education
   - Odds: long shot (the smallest award is more than twice your annual budget)
 - **Head Start/Early Head Grants in Multiple States** (Administration for Children and Families - OHS, grant) [grants.gov](https://www.grants.gov/search-results-detail/363791)
-  - Due in 76 days
+  - Due in 75 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches low-income, youth-education
@@ -105,7 +105,7 @@ Checked **1065** opportunities: **14** apply now, **4** prepare for, **1047** sk
   - Matches community-development
   - Only part of the area qualifies: check the address
 - **Golden LEAF Open Grants Program** (Golden LEAF Foundation, grant) [curated](https://goldenleaf.org/funding-opportunities/open-grants/)
-  - Due in 2 days, but you need about 17. Get ready for the next round.
+  - Due in 1 days, but you need about 17. Get ready for the next round.
   - Get letters of support
   - Open to nonprofit applicants
   - Matches community-development
@@ -115,14 +115,14 @@ Checked **1065** opportunities: **14** apply now, **4** prepare for, **1047** sk
 
 | Reason | Count |
 | --- | ---: |
-| Only for | 716 |
-| No match to your focus areas | 131 |
-| Not open to nonprofits | 121 |
-| Closed | 29 |
+| Only for | 715 |
+| No match to your focus areas | 129 |
+| Not open to nonprofits | 123 |
+| Closed | 30 |
 | Weak match | 26 |
 | Outside your area | 12 |
 | Notice or request for information, not a funding call | 4 |
-| Not enough time | 3 |
 | For Alaska only | 3 |
+| Not enough time | 2 |
 | Too big for your budget | 1 |
 | For Guam only | 1 |

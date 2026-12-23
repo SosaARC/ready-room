@@ -1,33 +1,37 @@
-# Collector report, 2026-12-22
+# Collector report, 2026-12-23
 
 | Source | Records | Status |
 | --- | ---: | --- |
-| grants.gov | 1001 | ok |
+| grants.gov | 1000 | ok |
 | sbir.gov | 0 | unavailable |
 | sam.gov contracts | 0 | ok |
 | sam.gov assistance listings | 0 | ok |
 
-**1001 open opportunities. 5 new since the last run, 0 closed or removed.**
+**1000 open opportunities. 2 new since the last run, 3 closed or removed.**
 
 ## Curated pages that changed (re-check these in data/grants.json)
 
+- [NC IDEA SEED Grant](https://ncidea.org/nc-idea-seed/) (`nc-idea-seed`)
+- [NC IDEA MICRO Grant](https://ncidea.org/nc-idea-micro/) (`nc-idea-micro`)
+- [One North Carolina Small Business Program: Incentive Funds](https://www.commerce.nc.gov/grants-incentives/technology-funds/one-north-carolina-small-business-program) (`onc-sbp-incentive`)
+- [One North Carolina Small Business Program: SBIR/STTR Matching Funds](https://www.commerce.nc.gov/news/press-releases/2026/10/08/north-carolina-makes-2-million-funding-available-support-innovative-small-businesses) (`onc-sbp-matching`)
+- [NC Building Reuse Program](https://www.commerce.nc.gov/news/press-releases/2026/10/15/governor-stein-announces-504-million-investment-and-78-new-jobs-rural-north-carolina) (`nc-building-reuse`)
+- [NC Job Ready Grants (Workforce Investment Grants)](https://www.commerce.nc.gov/grants-incentives/workforce-grants/job-ready-grants) (`nc-job-ready-grants`)
 - [Forsyth County Community Grants](https://forsyth.cc/communitygrants/) (`forsyth-community-grants`)
-- [Walmart Spark Good Local Grants](https://walmart.org/how-we-give/program-guidelines/spark-good-local-grants-guidelines) (`walmart-spark-good`)
+- [Foundation for a Healthy High Point Small Grants](https://www.healthyhighpoint.org/grantmaking/small-grants/) (`fhhp-small-grants`)
+- [Foundation for a Healthy High Point Impact Grants](https://www.healthyhighpoint.org/grantmaking/impact-grants/) (`fhhp-impact-grants`)
 - [Davie Community Foundation Community Grants](https://www.daviefoundation.org/grants/community/) (`davie-cf-community-grants`)
+- [NC Arts Council Project Support Grants](https://www.ncarts.org/grants-resources/grants-dashboard/project-support-grants) (`ncac-project-support`)
+- [NC Rural Infrastructure Grant](https://www.commerce.nc.gov/grants-incentives/public-infrastructure-funds/infrastructure-state-rural-grants) (`nc-rural-infrastructure`)
+- [NC Rural Downtown Economic Development Grant](https://www.commerce.nc.gov/about-us/divisions-programs/rural-economic-development-division/rural-grant-programs) (`nc-rural-downtown-econ-dev`)
 
 ## New
 
-- Great Lakes Restoration Initiative: Forest Restoration Grant Program (Forest Service), due 2027-04-05 [grants.gov](https://www.grants.gov/search-results-detail/363737)
-- Great Lakes Restoration Initiative: Cooperative Weed Management Area Grant Program (Forest Service), due 2027-04-05 [grants.gov](https://www.grants.gov/search-results-detail/363753)
-- Organic Certification Cost Share Program (Farm Service Agency), due 2027-01-20 [grants.gov](https://www.grants.gov/search-results-detail/364470)
-- Organic Certification Cost Share Program (Farm Service Agency), due 2027-01-20 [grants.gov](https://www.grants.gov/search-results-detail/364469)
-- Advancing Aging Network Capacity to Recognize and Support Family, Kinship and Tribal Caregivers (Administration for Community Living), due 2027-05-01 [grants.gov](https://www.grants.gov/search-results-detail/364472)
+- BJA FY26 State Criminal Alien Assistance Program (SCAAP) (Bureau of Justice Assistance), due 2027-01-05 [grants.gov](https://www.grants.gov/search-results-detail/364224)
+- FY27 Tribal Grant Directed Announcement for the Abandoned Hardrock Mine Reclamation Program (Interior Business Center), due 2027-04-15 [grants.gov](https://www.grants.gov/search-results-detail/364474)
 
 ## Closing in the next 3 weeks
 
-- 2026-12-22: OJJDP FY 2026 Second Chance Act Youth Reentry Program (Office of Juvenile Justice Delinquency Prevention)
-- 2026-12-22: OJJDP FY 2026 Strategies to Support Children Exposed to Violence (Office of Juvenile Justice Delinquency Prevention)
-- 2026-12-22: Regional Excellence for Access to Comprehensive Care for Hemophilia Networks (REACH Networks) (Health Resources and Services Administration)
 - 2026-12-28: FY 2027 Crash Causal Factors Program (DOT-Federal Motor Carrier Safety Administration)
 - 2026-12-30: Fiscal Year (FY) 2027 Service Area Competition (SAC) (Health Resources and Services Administration)
 - 2026-12-30: Fiscal Year (FY) 2027 Service Area Competition (SAC) (Health Resources and Services Administration)
@@ -41,6 +45,7 @@
 - 2026-12-31: Technical Assistance and Training Grant Program (Rural Utilities Service)
 - 2027-01-01: ERDC Broad Agency Announcement (Engineer Research and Development Center)
 - 2027-01-04: Residential Services for Unaccompanied Alien Children (Administration for Children and Families - ORR)
+- 2027-01-05: BJA FY26 State Criminal Alien Assistance Program (SCAAP) (Bureau of Justice Assistance)
 - 2027-01-05: Cooperative Research Agreements Related to the World Trade Center Health Program (U01) (Centers for Disease Control and Prevention - ERA)
 - 2027-01-05: OJP FY 2026 Integrity in American Elections Grant Program (Bureau of Justice Assistance)
 - 2027-01-05: Resident Opportunity and Self-Sufficiency Service Coordinator (ROSS-SC) Program – Fiscal Year 2026 (Department of Housing and Urban Development)
@@ -48,7 +53,6 @@
 - 2027-01-07: Academic-Industrial Partnerships (AIP) to Translate and Validate In Vivo Imaging Systems (R01 Clinical Trial Optional) (National Institutes of Health)
 - 2027-01-07: Accelerating Solutions to Improve Access and Quality of Empirically-Supported Practices for Youth Mental Health (R01 Clinical Trial Optional) (National Institutes of Health)
 - 2027-01-07: Cancer Prevention and Control Clinical Trials Grant Program (R01 Clinical Trial Required) (National Institutes of Health)
-- 2027-01-07: Data Driven Approaches to Crime and Traffic Safety (“DDACTS”) 2.0 (National Highway Traffic Safety Administration)
 - 2027-01-07: Developing novel theory and methods for understanding the genetic architecture of complex human traits (R21 Clinical Trial Not Allowed) (National Institutes of Health)
 - 2027-01-07: Intervention Research to Improve Native American Health (R01 Clinical Trial Optional) (National Institutes of Health)
 - 2027-01-07: Intervention Research to Improve Native American Health (R34 Clinical Trial Optional) (National Institutes of Health)
@@ -70,6 +74,10 @@
 - 2027-01-11: Harvest to Hallways: National School Lunch Program, Equipment Assistance Grants (Food and Nutrition Service)
 - 2027-01-11: NIH Specialized Center Grant (Parent P50) (National Institutes of Health)
 - 2027-01-11: Title X Family Planning Services Grants (Office of the Assistant Secretary for Health)
+- 2027-01-13: Endowments for Advancing the Humanities (National Endowment for the Humanities)
+- 2027-01-13: Fiscal Year (FY) 2027 AmeriCorps State and National Competitive Grants (AmeriCorps)
+- 2027-01-13: National Digital Newspaper Program (National Endowment for the Humanities)
+- 2027-01-13: SEFSC Bluefin Tuna Research Program (DOC NOAA - ERA Production)
 
 ## Pages the watcher could not check
 
