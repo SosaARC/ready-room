@@ -1,34 +1,25 @@
-# Collector report, 2026-12-23
+# Collector report, 2026-12-24
 
 | Source | Records | Status |
 | --- | ---: | --- |
-| grants.gov | 1000 | ok |
+| grants.gov | 998 | ok |
 | sbir.gov | 0 | unavailable |
 | sam.gov contracts | 0 | ok |
 | sam.gov assistance listings | 0 | ok |
 
-**1000 open opportunities. 2 new since the last run, 3 closed or removed.**
+**998 open opportunities. 0 new since the last run, 2 closed or removed.**
 
 ## Curated pages that changed (re-check these in data/grants.json)
 
 - [NC IDEA SEED Grant](https://ncidea.org/nc-idea-seed/) (`nc-idea-seed`)
 - [NC IDEA MICRO Grant](https://ncidea.org/nc-idea-micro/) (`nc-idea-micro`)
-- [One North Carolina Small Business Program: Incentive Funds](https://www.commerce.nc.gov/grants-incentives/technology-funds/one-north-carolina-small-business-program) (`onc-sbp-incentive`)
-- [One North Carolina Small Business Program: SBIR/STTR Matching Funds](https://www.commerce.nc.gov/news/press-releases/2026/10/08/north-carolina-makes-2-million-funding-available-support-innovative-small-businesses) (`onc-sbp-matching`)
-- [NC Building Reuse Program](https://www.commerce.nc.gov/news/press-releases/2026/10/15/governor-stein-announces-504-million-investment-and-78-new-jobs-rural-north-carolina) (`nc-building-reuse`)
-- [NC Job Ready Grants (Workforce Investment Grants)](https://www.commerce.nc.gov/grants-incentives/workforce-grants/job-ready-grants) (`nc-job-ready-grants`)
+- [Mobile Sources Emissions Reductions Grant (MSERG)](https://www.deq.nc.gov/about/divisions/air-quality/motor-vehicles-and-air-quality/mobile-sources-emissions-reductions-grant) (`nc-deq-mserg`)
+- [Winston-Salem Foundation Community Grants: Small Grants](https://www.wsfoundation.org/grant-seekers/small-grants) (`wsf-small-grants`)
+- [Winston-Salem Foundation Capacity-Building Grants](https://wsfoundation.org/grants) (`wsf-capacity-building`)
+- [Civic Engagement & Inclusion: Community-Led Organizations](https://www.wsfoundation.org/grant-seekers/community-led-organizations) (`wsf-community-led-orgs`)
 - [Forsyth County Community Grants](https://forsyth.cc/communitygrants/) (`forsyth-community-grants`)
 - [Foundation for a Healthy High Point Small Grants](https://www.healthyhighpoint.org/grantmaking/small-grants/) (`fhhp-small-grants`)
 - [Foundation for a Healthy High Point Impact Grants](https://www.healthyhighpoint.org/grantmaking/impact-grants/) (`fhhp-impact-grants`)
-- [Davie Community Foundation Community Grants](https://www.daviefoundation.org/grants/community/) (`davie-cf-community-grants`)
-- [NC Arts Council Project Support Grants](https://www.ncarts.org/grants-resources/grants-dashboard/project-support-grants) (`ncac-project-support`)
-- [NC Rural Infrastructure Grant](https://www.commerce.nc.gov/grants-incentives/public-infrastructure-funds/infrastructure-state-rural-grants) (`nc-rural-infrastructure`)
-- [NC Rural Downtown Economic Development Grant](https://www.commerce.nc.gov/about-us/divisions-programs/rural-economic-development-division/rural-grant-programs) (`nc-rural-downtown-econ-dev`)
-
-## New
-
-- BJA FY26 State Criminal Alien Assistance Program (SCAAP) (Bureau of Justice Assistance), due 2027-01-05 [grants.gov](https://www.grants.gov/search-results-detail/364224)
-- FY27 Tribal Grant Directed Announcement for the Abandoned Hardrock Mine Reclamation Program (Interior Business Center), due 2027-04-15 [grants.gov](https://www.grants.gov/search-results-detail/364474)
 
 ## Closing in the next 3 weeks
 
@@ -78,6 +69,9 @@
 - 2027-01-13: Fiscal Year (FY) 2027 AmeriCorps State and National Competitive Grants (AmeriCorps)
 - 2027-01-13: National Digital Newspaper Program (National Endowment for the Humanities)
 - 2027-01-13: SEFSC Bluefin Tuna Research Program (DOC NOAA - ERA Production)
+- 2027-01-14: Human Networks and Data Science (HNDS) (U.S. National Science Foundation)
+- 2027-01-14: NEA Jazz Masters Tribute Concert and Related Events, FY 2027 (National Endowment for the Arts)
+- 2027-01-14: National Services for State Arts Agencies and Regional Arts Organizations (National Endowment for the Arts)
 
 ## Pages the watcher could not check
 
@@ -98,6 +92,7 @@
 - `hoh-small-business-grant`: robots.txt does not allow automated checks
 - `tory-burch-fellows`: robots.txt does not allow automated checks
 - `lowes-community-impact`: robots.txt does not allow automated checks
+- `davie-cf-community-grants`: robots.txt does not allow automated checks
 - `graham-facade-grant`: robots.txt does not allow automated checks
 - `elkin-facade-grant`: robots.txt does not allow automated checks
 - `thomasville-pace-facade`: HTTP Error 404: Not Found
