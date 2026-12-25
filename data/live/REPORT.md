@@ -1,4 +1,4 @@
-# Collector report, 2026-12-24
+# Collector report, 2026-12-25
 
 | Source | Records | Status |
 | --- | ---: | --- |
@@ -7,16 +7,12 @@
 | sam.gov contracts | 0 | ok |
 | sam.gov assistance listings | 0 | ok |
 
-**998 open opportunities. 0 new since the last run, 2 closed or removed.**
+**998 open opportunities. 0 new since the last run, 0 closed or removed.**
 
 ## Curated pages that changed (re-check these in data/grants.json)
 
 - [NC IDEA SEED Grant](https://ncidea.org/nc-idea-seed/) (`nc-idea-seed`)
 - [NC IDEA MICRO Grant](https://ncidea.org/nc-idea-micro/) (`nc-idea-micro`)
-- [Mobile Sources Emissions Reductions Grant (MSERG)](https://www.deq.nc.gov/about/divisions/air-quality/motor-vehicles-and-air-quality/mobile-sources-emissions-reductions-grant) (`nc-deq-mserg`)
-- [Winston-Salem Foundation Community Grants: Small Grants](https://www.wsfoundation.org/grant-seekers/small-grants) (`wsf-small-grants`)
-- [Winston-Salem Foundation Capacity-Building Grants](https://wsfoundation.org/grants) (`wsf-capacity-building`)
-- [Civic Engagement & Inclusion: Community-Led Organizations](https://www.wsfoundation.org/grant-seekers/community-led-organizations) (`wsf-community-led-orgs`)
 - [Forsyth County Community Grants](https://forsyth.cc/communitygrants/) (`forsyth-community-grants`)
 - [Foundation for a Healthy High Point Small Grants](https://www.healthyhighpoint.org/grantmaking/small-grants/) (`fhhp-small-grants`)
 - [Foundation for a Healthy High Point Impact Grants](https://www.healthyhighpoint.org/grantmaking/impact-grants/) (`fhhp-impact-grants`)
@@ -72,6 +68,11 @@
 - 2027-01-14: Human Networks and Data Science (HNDS) (U.S. National Science Foundation)
 - 2027-01-14: NEA Jazz Masters Tribute Concert and Related Events, FY 2027 (National Endowment for the Arts)
 - 2027-01-14: National Services for State Arts Agencies and Regional Arts Organizations (National Endowment for the Arts)
+- 2027-01-15: F26AS00088 Endangered Species Conservation – Wolf Livestock Loss Compensation and Prevention (Fish and Wildlife Service)
+- 2027-01-15: HEAL Initiative: Studies to Enable Analgesic Discovery (R61/R33 - Clinical Trial Not Allowed) (National Institutes of Health)
+- 2027-01-15: Linguistics (U.S. National Science Foundation)
+- 2027-01-15: NOI: PROSPECT Program: Providing Opportunities for Specialized Education in Critical Technologies (Golden Field Office)
+- 2027-01-15: Social Psychology (U.S. National Science Foundation)
 
 ## Pages the watcher could not check
 
@@ -92,7 +93,6 @@
 - `hoh-small-business-grant`: robots.txt does not allow automated checks
 - `tory-burch-fellows`: robots.txt does not allow automated checks
 - `lowes-community-impact`: robots.txt does not allow automated checks
-- `davie-cf-community-grants`: robots.txt does not allow automated checks
 - `graham-facade-grant`: robots.txt does not allow automated checks
 - `elkin-facade-grant`: robots.txt does not allow automated checks
 - `thomasville-pace-facade`: HTTP Error 404: Not Found

@@ -1,4 +1,4 @@
-# Funnel for Example Youth Literacy Nonprofit, 2026-12-24
+# Funnel for Example Youth Literacy Nonprofit, 2026-12-25
 
 Checked **1062** opportunities: **14** apply now, **4** prepare for, **1044** skipped.
 
@@ -40,19 +40,19 @@ Checked **1062** opportunities: **14** apply now, **4** prepare for, **1044** sk
   - Matches community-development
   - Only part of the area qualifies: check the address
 - **21st Century Conservation Service Corps – National Youth and Veteran Cooperative Agreements** (National Park Service, grant) [grants.gov](https://www.grants.gov/search-results-detail/364361)
-  - Due in 1811 days
+  - Due in 1810 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches education, youth-education
   - Odds: fair (Competitive national pool)
 - **Early Head Start Expansion and Early Head Start - Child Care Partnership Grants in Multiple States** (Administration for Children and Families - OHS, grant) [grants.gov](https://www.grants.gov/search-results-detail/363792)
-  - Due in 74 days
+  - Due in 73 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches low-income, youth-education
   - Odds: long shot (the smallest award is more than twice your annual budget)
 - **Head Start/Early Head Grants in Multiple States** (Administration for Children and Families - OHS, grant) [grants.gov](https://www.grants.gov/search-results-detail/363791)
-  - Due in 74 days
+  - Due in 73 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches low-income, youth-education
@@ -105,7 +105,7 @@ Checked **1062** opportunities: **14** apply now, **4** prepare for, **1044** sk
   - Matches community-development
   - Only part of the area qualifies: check the address
 - **Golden LEAF Open Grants Program** (Golden LEAF Foundation, grant) [curated](https://goldenleaf.org/funding-opportunities/open-grants/)
-  - Due in 0 days, but you need about 17. Get ready for the next round.
+  - Last round closed 2026-12-24. Get ready for the next one (about 17 days of prep).
   - Get letters of support
   - Open to nonprofit applicants
   - Matches community-development
@@ -116,9 +116,9 @@ Checked **1062** opportunities: **14** apply now, **4** prepare for, **1044** sk
 | Reason | Count |
 | --- | ---: |
 | Only for | 713 |
-| No match to your focus areas | 129 |
+| No match to your focus areas | 130 |
 | Not open to nonprofits | 123 |
-| Closed | 30 |
+| Closed | 29 |
 | Weak match | 26 |
 | Outside your area | 12 |
 | Notice or request for information, not a funding call | 4 |
