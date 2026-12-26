@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-25T16:32:29+00:00",
+ "run_at": "2026-12-26T15:40:19+00:00",
  "sources": {
   "grants.gov": {
    "ok": true,
@@ -22,6 +22,6 @@
  "total": 998,
  "new": 0,
  "removed": 0,
- "pages_changed": 5,
+ "pages_changed": 3,
  "pages_unchecked": 26
 }
