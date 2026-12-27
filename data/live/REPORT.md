@@ -1,4 +1,4 @@
-# Collector report, 2026-12-26
+# Collector report, 2026-12-27
 
 | Source | Records | Status |
 | --- | ---: | --- |
@@ -13,7 +13,6 @@
 
 - [NC IDEA SEED Grant](https://ncidea.org/nc-idea-seed/) (`nc-idea-seed`)
 - [NC IDEA MICRO Grant](https://ncidea.org/nc-idea-micro/) (`nc-idea-micro`)
-- [Forsyth County Community Grants](https://forsyth.cc/communitygrants/) (`forsyth-community-grants`)
 
 ## Closing in the next 3 weeks
 
