@@ -1,6 +1,6 @@
-# Funnel for Example Youth Literacy Nonprofit, 2026-12-27
+# Funnel for Example Youth Literacy Nonprofit, 2026-12-28
 
-Checked **1062** opportunities: **14** apply now, **4** prepare for, **1044** skipped.
+Checked **1065** opportunities: **14** apply now, **4** prepare for, **1047** skipped.
 
 ## Apply now
 
@@ -40,19 +40,19 @@ Checked **1062** opportunities: **14** apply now, **4** prepare for, **1044** sk
   - Matches community-development
   - Only part of the area qualifies: check the address
 - **21st Century Conservation Service Corps – National Youth and Veteran Cooperative Agreements** (National Park Service, grant) [grants.gov](https://www.grants.gov/search-results-detail/364361)
-  - Due in 1808 days
+  - Due in 1807 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches education, youth-education
   - Odds: fair (Competitive national pool)
 - **Early Head Start Expansion and Early Head Start - Child Care Partnership Grants in Multiple States** (Administration for Children and Families - OHS, grant) [grants.gov](https://www.grants.gov/search-results-detail/363792)
-  - Due in 71 days
+  - Due in 70 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches low-income, youth-education
   - Odds: long shot (the smallest award is more than twice your annual budget)
 - **Head Start/Early Head Grants in Multiple States** (Administration for Children and Families - OHS, grant) [grants.gov](https://www.grants.gov/search-results-detail/363791)
-  - Due in 71 days
+  - Due in 70 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches low-income, youth-education
@@ -115,9 +115,9 @@ Checked **1062** opportunities: **14** apply now, **4** prepare for, **1044** sk
 
 | Reason | Count |
 | --- | ---: |
-| Only for | 713 |
-| No match to your focus areas | 130 |
-| Not open to nonprofits | 123 |
+| Only for | 714 |
+| No match to your focus areas | 131 |
+| Not open to nonprofits | 124 |
 | Closed | 29 |
 | Weak match | 26 |
 | Outside your area | 12 |

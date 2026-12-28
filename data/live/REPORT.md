@@ -1,18 +1,25 @@
-# Collector report, 2026-12-27
+# Collector report, 2026-12-28
 
 | Source | Records | Status |
 | --- | ---: | --- |
-| grants.gov | 998 | ok |
+| grants.gov | 1001 | ok |
 | sbir.gov | 0 | unavailable |
 | sam.gov contracts | 0 | ok |
 | sam.gov assistance listings | 0 | ok |
 
-**998 open opportunities. 0 new since the last run, 0 closed or removed.**
+**1001 open opportunities. 3 new since the last run, 0 closed or removed.**
 
 ## Curated pages that changed (re-check these in data/grants.json)
 
 - [NC IDEA SEED Grant](https://ncidea.org/nc-idea-seed/) (`nc-idea-seed`)
 - [NC IDEA MICRO Grant](https://ncidea.org/nc-idea-micro/) (`nc-idea-micro`)
+- [Forsyth County Community Grants](https://forsyth.cc/communitygrants/) (`forsyth-community-grants`)
+
+## New
+
+- Philippines English Access Scholarship Program: Academic English for University Readiness, 2027-2028 (U.S. Mission to the Philippines), due 2027-02-01 [grants.gov](https://www.grants.gov/search-results-detail/364480)
+- Preventive Medicine Residency (PMR) (Health Resources and Services Administration), due 2027-03-19 [grants.gov](https://www.grants.gov/search-results-detail/364481)
+- Standing Announcement for Tribal Title IV-E Plan Development Grants (Administration for Children and Families - ACYF/CB), due 2026-01-12 [grants.gov](https://www.grants.gov/search-results-detail/355742)
 
 ## Closing in the next 3 weeks
 
@@ -70,6 +77,7 @@
 - 2027-01-15: Linguistics (U.S. National Science Foundation)
 - 2027-01-15: NOI: PROSPECT Program: Providing Opportunities for Specialized Education in Critical Technologies (Golden Field Office)
 - 2027-01-15: Social Psychology (U.S. National Science Foundation)
+- 2027-01-18: Ryan White HIV/AIDS Program (RWHAP) Integrated HIV/AIDS Planning Resource Allocation Cooperative Agreement (Health Resources and Services Administration)
 
 ## Pages the watcher could not check
 
