@@ -1,29 +1,30 @@
-# Collector report, 2026-12-28
+# Collector report, 2026-12-29
 
 | Source | Records | Status |
 | --- | ---: | --- |
-| grants.gov | 1001 | ok |
+| grants.gov | 1002 | ok |
 | sbir.gov | 0 | unavailable |
 | sam.gov contracts | 0 | ok |
 | sam.gov assistance listings | 0 | ok |
 
-**1001 open opportunities. 3 new since the last run, 0 closed or removed.**
+**1002 open opportunities. 2 new since the last run, 1 closed or removed.**
 
 ## Curated pages that changed (re-check these in data/grants.json)
 
 - [NC IDEA SEED Grant](https://ncidea.org/nc-idea-seed/) (`nc-idea-seed`)
 - [NC IDEA MICRO Grant](https://ncidea.org/nc-idea-micro/) (`nc-idea-micro`)
-- [Forsyth County Community Grants](https://forsyth.cc/communitygrants/) (`forsyth-community-grants`)
+- [Mobile Sources Emissions Reductions Grant (MSERG)](https://www.deq.nc.gov/about/divisions/air-quality/motor-vehicles-and-air-quality/mobile-sources-emissions-reductions-grant) (`nc-deq-mserg`)
+- [Foundation for a Healthy High Point Small Grants](https://www.healthyhighpoint.org/grantmaking/small-grants/) (`fhhp-small-grants`)
+- [Foundation for a Healthy High Point Impact Grants](https://www.healthyhighpoint.org/grantmaking/impact-grants/) (`fhhp-impact-grants`)
+- [Davie Community Foundation Community Grants](https://www.daviefoundation.org/grants/community/) (`davie-cf-community-grants`)
 
 ## New
 
-- Philippines English Access Scholarship Program: Academic English for University Readiness, 2027-2028 (U.S. Mission to the Philippines), due 2027-02-01 [grants.gov](https://www.grants.gov/search-results-detail/364480)
-- Preventive Medicine Residency (PMR) (Health Resources and Services Administration), due 2027-03-19 [grants.gov](https://www.grants.gov/search-results-detail/364481)
-- Standing Announcement for Tribal Title IV-E Plan Development Grants (Administration for Children and Families - ACYF/CB), due 2026-01-12 [grants.gov](https://www.grants.gov/search-results-detail/355742)
+- Healthy Homes Production Grant Program (Department of Housing and Urban Development), due 2027-06-01 [grants.gov](https://www.grants.gov/search-results-detail/364484)
+- Lead Hazard Reduction Grant Program (Department of Housing and Urban Development), due 2027-05-03 [grants.gov](https://www.grants.gov/search-results-detail/364483)
 
 ## Closing in the next 3 weeks
 
-- 2026-12-28: FY 2027 Crash Causal Factors Program (DOT-Federal Motor Carrier Safety Administration)
 - 2026-12-30: Fiscal Year (FY) 2027 Service Area Competition (SAC) (Health Resources and Services Administration)
 - 2026-12-30: Fiscal Year (FY) 2027 Service Area Competition (SAC) (Health Resources and Services Administration)
 - 2026-12-30: Fiscal Year (FY) 2027 Service Area Competition (SAC) (Health Resources and Services Administration)
@@ -78,11 +79,17 @@
 - 2027-01-15: NOI: PROSPECT Program: Providing Opportunities for Specialized Education in Critical Technologies (Golden Field Office)
 - 2027-01-15: Social Psychology (U.S. National Science Foundation)
 - 2027-01-18: Ryan White HIV/AIDS Program (RWHAP) Integrated HIV/AIDS Planning Resource Allocation Cooperative Agreement (Health Resources and Services Administration)
+- 2027-01-19: Decision, Risk and Management Sciences (DRMS) (U.S. National Science Foundation)
+- 2027-01-19: Fiscal Years 2025 and 2026 Congestion Relief Program (DOT Federal Highway Administration)
+- 2027-01-19: Solid fuel Oxidation Leveraging Increased power and energy Density by Design (SOLIDD) (Advanced Research Projects Agency Energy)
+- 2027-01-19: Solid fuel Oxidation Leveraging Increased power and energy Density by Design SBIR/STTR (SOLIDD SBIR/STTR) (Advanced Research Projects Agency Energy)
 
 ## Pages the watcher could not check
 
 - `golden-leaf-open-grants`: robots.txt does not allow automated checks
 - `ptrc-wdb-iwt-ojt`: robots.txt does not allow automated checks
+- `forsyth-community-grants`: robots.txt does not allow automated checks
+- `forsyth-small-business-ida`: robots.txt does not allow automated checks
 - `ws-business-plan-contest`: robots.txt does not allow automated checks
 - `cfgg-grants`: robots.txt does not allow automated checks
 - `creative-greensboro-sustaining`: robots.txt does not allow automated checks

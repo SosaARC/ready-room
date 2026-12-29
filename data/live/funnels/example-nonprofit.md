@@ -1,6 +1,6 @@
-# Funnel for Example Youth Literacy Nonprofit, 2026-12-28
+# Funnel for Example Youth Literacy Nonprofit, 2026-12-29
 
-Checked **1065** opportunities: **14** apply now, **4** prepare for, **1047** skipped.
+Checked **1066** opportunities: **14** apply now, **4** prepare for, **1048** skipped.
 
 ## Apply now
 
@@ -40,19 +40,19 @@ Checked **1065** opportunities: **14** apply now, **4** prepare for, **1047** sk
   - Matches community-development
   - Only part of the area qualifies: check the address
 - **21st Century Conservation Service Corps – National Youth and Veteran Cooperative Agreements** (National Park Service, grant) [grants.gov](https://www.grants.gov/search-results-detail/364361)
-  - Due in 1807 days
+  - Due in 1806 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches education, youth-education
   - Odds: fair (Competitive national pool)
 - **Early Head Start Expansion and Early Head Start - Child Care Partnership Grants in Multiple States** (Administration for Children and Families - OHS, grant) [grants.gov](https://www.grants.gov/search-results-detail/363792)
-  - Due in 70 days
+  - Due in 69 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches low-income, youth-education
   - Odds: long shot (the smallest award is more than twice your annual budget)
 - **Head Start/Early Head Grants in Multiple States** (Administration for Children and Families - OHS, grant) [grants.gov](https://www.grants.gov/search-results-detail/363791)
-  - Due in 70 days
+  - Due in 69 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches low-income, youth-education
@@ -119,7 +119,7 @@ Checked **1065** opportunities: **14** apply now, **4** prepare for, **1047** sk
 | No match to your focus areas | 131 |
 | Not open to nonprofits | 124 |
 | Closed | 29 |
-| Weak match | 26 |
+| Weak match | 27 |
 | Outside your area | 12 |
 | Notice or request for information, not a funding call | 4 |
 | For Alaska only | 3 |
