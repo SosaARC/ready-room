@@ -1,4 +1,4 @@
-# Funnel for 5908 Logistics, 2026-12-29
+# Funnel for 5908 Logistics, 2026-12-30
 
 Checked **1066** opportunities: **4** apply now, **5** prepare for, **1057** skipped.
 
