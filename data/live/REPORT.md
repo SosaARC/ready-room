@@ -1,30 +1,23 @@
-# Collector report, 2026-12-30
+# Collector report, 2026-12-31
 
 | Source | Records | Status |
 | --- | ---: | --- |
-| grants.gov | 1002 | ok |
+| grants.gov | 998 | ok |
 | sbir.gov | 0 | unavailable |
 | sam.gov contracts | 0 | ok |
 | sam.gov assistance listings | 0 | ok |
 
-**1002 open opportunities. 0 new since the last run, 0 closed or removed.**
+**998 open opportunities. 0 new since the last run, 4 closed or removed.**
 
 ## Curated pages that changed (re-check these in data/grants.json)
 
 - [NC IDEA SEED Grant](https://ncidea.org/nc-idea-seed/) (`nc-idea-seed`)
 - [NC IDEA MICRO Grant](https://ncidea.org/nc-idea-micro/) (`nc-idea-micro`)
 - [Forsyth County Community Grants](https://forsyth.cc/communitygrants/) (`forsyth-community-grants`)
-- [Amber Grant](https://ambergrantsforwomen.com/grant-rules/) (`amber-grant`)
-- [Foundation for a Healthy High Point Small Grants](https://www.healthyhighpoint.org/grantmaking/small-grants/) (`fhhp-small-grants`)
-- [Foundation for a Healthy High Point Impact Grants](https://www.healthyhighpoint.org/grantmaking/impact-grants/) (`fhhp-impact-grants`)
-- [Davie Community Foundation Community Grants](https://www.daviefoundation.org/grants/community/) (`davie-cf-community-grants`)
+- [Artist Support Grants (Davidson, Davie, Forsyth, Guilford, Randolph consortium)](https://www.intothearts.org/post/artist-support-grants-application-open-monday-june-1-2026) (`ncac-artist-support-triad`)
 
 ## Closing in the next 3 weeks
 
-- 2026-12-30: Fiscal Year (FY) 2027 Service Area Competition (SAC) (Health Resources and Services Administration)
-- 2026-12-30: Fiscal Year (FY) 2027 Service Area Competition (SAC) (Health Resources and Services Administration)
-- 2026-12-30: Fiscal Year (FY) 2027 Service Area Competition (SAC) (Health Resources and Services Administration)
-- 2026-12-30: Fiscal Year 2024 Flood Mitigation Assistance Swift Current (Department of Homeland Security - FEMA)
 - 2026-12-31: Expanded Surveillance for Pediatric Infectious Diseases (Centers for Disease Control and Prevention - ERA)
 - 2026-12-31: F26AS00083 Aquatic Invasive Species Grants to Great Lakes States - Fiscal Year 2026 Great Lakes Restoration Initiative (Fish and Wildlife Service)
 - 2026-12-31: F26AS00084 Aquatic Invasive Species Grants to Great Lakes Tribes - Fiscal Year 2026 Great Lakes Restoration Initiative (Fish and Wildlife Service)
@@ -81,6 +74,8 @@
 - 2027-01-19: Solid fuel Oxidation Leveraging Increased power and energy Density by Design SBIR/STTR (SOLIDD SBIR/STTR) (Advanced Research Projects Agency Energy)
 - 2027-01-20: Improving Undergraduate STEM Education: Directorate for STEM Education (IUSE: EDU) (U.S. National Science Foundation)
 - 2027-01-20: Organic Certification Cost Share Program (Farm Service Agency)
+- 2027-01-20: Organic Certification Cost Share Program (Farm Service Agency)
+- 2027-01-20: Ryan White HIV/AIDS Program Part B AIDS Drug Assistance Program Training and Technical Assistance (Health Resources and Services Administration)
 
 ## Pages the watcher could not check
 
