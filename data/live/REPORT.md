@@ -1,29 +1,27 @@
-# Collector report, 2026-12-31
+# Collector report, 2027-01-01
 
 | Source | Records | Status |
 | --- | ---: | --- |
-| grants.gov | 998 | ok |
+| grants.gov | 993 | ok |
 | sbir.gov | 0 | unavailable |
 | sam.gov contracts | 0 | ok |
 | sam.gov assistance listings | 0 | ok |
 
-**998 open opportunities. 0 new since the last run, 4 closed or removed.**
+**993 open opportunities. 0 new since the last run, 5 closed or removed.**
 
 ## Curated pages that changed (re-check these in data/grants.json)
 
 - [NC IDEA SEED Grant](https://ncidea.org/nc-idea-seed/) (`nc-idea-seed`)
 - [NC IDEA MICRO Grant](https://ncidea.org/nc-idea-micro/) (`nc-idea-micro`)
+- [Winston-Salem Foundation Community Grants: Small Grants](https://www.wsfoundation.org/grant-seekers/small-grants) (`wsf-small-grants`)
+- [Winston-Salem Foundation Capacity-Building Grants](https://wsfoundation.org/grants) (`wsf-capacity-building`)
+- [Civic Engagement & Inclusion: Community-Led Organizations](https://www.wsfoundation.org/grant-seekers/community-led-organizations) (`wsf-community-led-orgs`)
 - [Forsyth County Community Grants](https://forsyth.cc/communitygrants/) (`forsyth-community-grants`)
-- [Artist Support Grants (Davidson, Davie, Forsyth, Guilford, Randolph consortium)](https://www.intothearts.org/post/artist-support-grants-application-open-monday-june-1-2026) (`ncac-artist-support-triad`)
+- [Forsyth County Small Business Individual Development Account (IDA)](https://forsyth.cc/housing/SmallBusinessIDA.aspx) (`forsyth-small-business-ida`)
+- [Amber Grant](https://ambergrantsforwomen.com/grant-rules/) (`amber-grant`)
 
 ## Closing in the next 3 weeks
 
-- 2026-12-31: Expanded Surveillance for Pediatric Infectious Diseases (Centers for Disease Control and Prevention - ERA)
-- 2026-12-31: F26AS00083 Aquatic Invasive Species Grants to Great Lakes States - Fiscal Year 2026 Great Lakes Restoration Initiative (Fish and Wildlife Service)
-- 2026-12-31: F26AS00084 Aquatic Invasive Species Grants to Great Lakes Tribes - Fiscal Year 2026 Great Lakes Restoration Initiative (Fish and Wildlife Service)
-- 2026-12-31: F26AS00085 Aquatic Invasive Species Interjurisdictional Grants to the Great Lakes States and Tribes - Fiscal Year 2026 Great Lakes Restoration Initiative (Fish and Wildlife Service)
-- 2026-12-31: Improving Protection against Influenza and Other Respiratory Pathogens: the US Flu VE Network (Centers for Disease Control and Prevention - ERA)
-- 2026-12-31: Technical Assistance and Training Grant Program (Rural Utilities Service)
 - 2027-01-01: ERDC Broad Agency Announcement (Engineer Research and Development Center)
 - 2027-01-04: Residential Services for Unaccompanied Alien Children (Administration for Children and Families - ORR)
 - 2027-01-05: BJA FY26 State Criminal Alien Assistance Program (SCAAP) (Bureau of Justice Assistance)
@@ -76,6 +74,7 @@
 - 2027-01-20: Organic Certification Cost Share Program (Farm Service Agency)
 - 2027-01-20: Organic Certification Cost Share Program (Farm Service Agency)
 - 2027-01-20: Ryan White HIV/AIDS Program Part B AIDS Drug Assistance Program Training and Technical Assistance (Health Resources and Services Administration)
+- 2027-01-22: National Bycatch Reduction Engineering Program (BREP) - FY2026/27 (DOC NOAA - ERA Production)
 
 ## Pages the watcher could not check
 
