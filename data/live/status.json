@@ -1,9 +1,9 @@
 {
- "run_at": "2027-01-01T17:21:03+00:00",
+ "run_at": "2027-01-02T16:14:44+00:00",
  "sources": {
   "grants.gov": {
    "ok": true,
-   "count": 993
+   "count": 992
   },
   "sbir.gov": {
    "ok": false,
@@ -19,9 +19,9 @@
    "count": 0
   }
  },
- "total": 993,
+ "total": 992,
  "new": 0,
- "removed": 5,
- "pages_changed": 8,
+ "removed": 1,
+ "pages_changed": 5,
  "pages_unchecked": 26
 }

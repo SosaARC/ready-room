@@ -1,6 +1,6 @@
-# Funnel for Example Youth Literacy Nonprofit, 2027-01-01
+# Funnel for Example Youth Literacy Nonprofit, 2027-01-02
 
-Checked **1057** opportunities: **14** apply now, **4** prepare for, **1039** skipped.
+Checked **1056** opportunities: **14** apply now, **4** prepare for, **1038** skipped.
 
 ## Apply now
 
@@ -40,19 +40,19 @@ Checked **1057** opportunities: **14** apply now, **4** prepare for, **1039** sk
   - Matches community-development
   - Only part of the area qualifies: check the address
 - **21st Century Conservation Service Corps – National Youth and Veteran Cooperative Agreements** (National Park Service, grant) [grants.gov](https://www.grants.gov/search-results-detail/364361)
-  - Due in 1803 days
+  - Due in 1802 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches education, youth-education
   - Odds: fair (Competitive national pool)
 - **Early Head Start Expansion and Early Head Start - Child Care Partnership Grants in Multiple States** (Administration for Children and Families - OHS, grant) [grants.gov](https://www.grants.gov/search-results-detail/363792)
-  - Due in 66 days
+  - Due in 65 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches low-income, youth-education
   - Odds: long shot (the smallest award is more than twice your annual budget)
 - **Head Start/Early Head Grants in Multiple States** (Administration for Children and Families - OHS, grant) [grants.gov](https://www.grants.gov/search-results-detail/363791)
-  - Due in 66 days
+  - Due in 65 days
   - Plan your match: this program requires cost share
   - Open to nonprofit applicants
   - Matches low-income, youth-education
@@ -115,7 +115,7 @@ Checked **1057** opportunities: **14** apply now, **4** prepare for, **1039** sk
 
 | Reason | Count |
 | --- | ---: |
-| Only for | 714 |
+| Only for | 713 |
 | Not open to nonprofits | 123 |
 | No match to your focus areas | 123 |
 | Closed | 30 |

@@ -1,28 +1,24 @@
-# Collector report, 2027-01-01
+# Collector report, 2027-01-02
 
 | Source | Records | Status |
 | --- | ---: | --- |
-| grants.gov | 993 | ok |
+| grants.gov | 992 | ok |
 | sbir.gov | 0 | unavailable |
 | sam.gov contracts | 0 | ok |
 | sam.gov assistance listings | 0 | ok |
 
-**993 open opportunities. 0 new since the last run, 5 closed or removed.**
+**992 open opportunities. 0 new since the last run, 1 closed or removed.**
 
 ## Curated pages that changed (re-check these in data/grants.json)
 
 - [NC IDEA SEED Grant](https://ncidea.org/nc-idea-seed/) (`nc-idea-seed`)
 - [NC IDEA MICRO Grant](https://ncidea.org/nc-idea-micro/) (`nc-idea-micro`)
-- [Winston-Salem Foundation Community Grants: Small Grants](https://www.wsfoundation.org/grant-seekers/small-grants) (`wsf-small-grants`)
-- [Winston-Salem Foundation Capacity-Building Grants](https://wsfoundation.org/grants) (`wsf-capacity-building`)
-- [Civic Engagement & Inclusion: Community-Led Organizations](https://www.wsfoundation.org/grant-seekers/community-led-organizations) (`wsf-community-led-orgs`)
 - [Forsyth County Community Grants](https://forsyth.cc/communitygrants/) (`forsyth-community-grants`)
-- [Forsyth County Small Business Individual Development Account (IDA)](https://forsyth.cc/housing/SmallBusinessIDA.aspx) (`forsyth-small-business-ida`)
 - [Amber Grant](https://ambergrantsforwomen.com/grant-rules/) (`amber-grant`)
+- [Artist Support Grants (Davidson, Davie, Forsyth, Guilford, Randolph consortium)](https://www.intothearts.org/post/artist-support-grants-application-open-monday-june-1-2026) (`ncac-artist-support-triad`)
 
 ## Closing in the next 3 weeks
 
-- 2027-01-01: ERDC Broad Agency Announcement (Engineer Research and Development Center)
 - 2027-01-04: Residential Services for Unaccompanied Alien Children (Administration for Children and Families - ORR)
 - 2027-01-05: BJA FY26 State Criminal Alien Assistance Program (SCAAP) (Bureau of Justice Assistance)
 - 2027-01-05: Cooperative Research Agreements Related to the World Trade Center Health Program (U01) (Centers for Disease Control and Prevention - ERA)
